@@ -1,0 +1,41 @@
+% Camera notice for each desk (problems F5, guide step 10.7): one A4 sheet, cut in half = one A5 notice per desk.
+% Build: xelatex camera-notice-a4.tex   (Sarabun, SIL OFL, in fonts/)
+\documentclass{article}
+\usepackage[a4paper,margin=0pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{Sarabun}[Path=fonts/, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold]
+\XeTeXlinebreaklocale "th"
+\XeTeXlinebreakskip=0pt plus 1pt
+\usepackage{tikz}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\definecolor{ink}{HTML}{1B1C1E}
+\definecolor{soft}{HTML}{5D6168}
+
+% one A5 notice (21 x 14.85 cm) with its lower-left corner at y = #1 cm
+\newcommand\notice[2]{%
+  \draw[soft, dash pattern=on 3pt off 3pt] (0,#1) rectangle (21,#1+14.85);
+  % a simple camera icon
+  \begin{scope}[shift={(2.3,#1+10.6)}, line width=2pt, ink]
+    \draw[rounded corners=4pt] (0,0) rectangle (3.2,2.1);
+    \draw (1.6,1.05) circle (0.62);
+    \fill (2.7,1.75) circle (0.12);
+    \draw[rounded corners=2pt] (0.9,2.1) -- (1.1,2.5) -- (2.1,2.5) -- (2.3,2.1);
+  \end{scope}
+  \node[anchor=north west, text=ink, font=\fontsize{30}{34}\selectfont\bfseries] at (6.6,#1+13.3) {โต๊ะนี้มีกล้อง};
+  \node[anchor=north west, text=ink, font=\fontsize{22}{26}\selectfont\bfseries] at (6.6,#1+11.4) {This desk has a camera};
+  \node[anchor=north west, text width=17cm, align=left, text=ink, font=\fontsize{13.5}{19}\selectfont] at (2.3,#1+8.7) {%
+    กล้องถ่ายภาพเพียง 1 ภาพ เฉพาะตอนตรวจโต๊ะหลังจากคุณลุกไปนาน เพื่อดูว่ามีของวางทิ้งไว้หรือไม่
+    ภาพถูกส่งให้ AI ตรวจแล้วทิ้ง ระบบไม่เก็บภาพไว้\par\medskip
+    It takes one photo only when the desk is checked, after you have been away for a while, to see whether
+    things were left on it. An AI checks the photo; the system does not store it.};
+  \node[anchor=south west, text=soft, font=\fontsize{12}{14}\selectfont] at (2.3,#1+1.1) {Ghost-Desk Monitor \textperiodcentered\ desk #2};
+}
+
+\begin{document}
+\begin{tikzpicture}[remember picture, overlay, shift={(current page.south west)}, x=1cm, y=1cm]
+  \notice{14.85}{D01}
+  \notice{0}{D02}
+\end{tikzpicture}
+\null
+\end{document}
