@@ -1,0 +1,299 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1400 1000' width='1400' height='1000' role='img' aria-label='Node pin map: every wire on the FireBeetle 2' font-family='Segoe UI, Helvetica, Arial, sans-serif'>
+<rect class='wd-paper' width='1400' height='1000' fill='#ffffff'/>
+<rect x='80' y='846' width='1210' height='86' rx='6' fill='#f5f2ea' stroke='#cfc8b6' stroke-width='1.5'/>
+<line x1='98' y1='858' x2='1272' y2='858' stroke='#d1453b' stroke-width='2.5'/>
+<line x1='98' y1='920' x2='1272' y2='920' stroke='#2f6fb0' stroke-width='2.5'/>
+<rect x='116.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='116.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='144.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='144.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='172.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='172.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='200.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='200.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='228.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='228.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='284.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='284.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='312.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='312.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='340.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='340.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='368.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='368.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='396.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='396.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='452.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='452.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='480.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='480.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='508.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='508.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='536.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='536.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='564.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='564.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='620.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='620.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='648.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='648.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='676.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='676.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='704.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='704.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='732.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='732.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='788.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='788.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='816.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='816.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='844.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='844.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='872.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='872.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='900.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='900.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='956.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='956.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='984.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='984.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1012.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1012.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1040.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1040.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1068.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1068.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1124.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1124.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1152.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1152.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1180.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1180.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1208.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1208.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1236.5' y='870.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<rect x='1236.5' y='900.5' width='7' height='7' rx='1' fill='#8f887a'/>
+<text x='92' y='874' font-size='18' font-weight='700' fill='#d1453b' text-anchor='middle' dominant-baseline='central'>+</text>
+<text x='92' y='904' font-size='20' font-weight='700' fill='#2f6fb0' text-anchor='middle' dominant-baseline='central'>−</text>
+<text x='1278' y='874' font-size='18' font-weight='700' fill='#d1453b' text-anchor='middle' dominant-baseline='central'>+</text>
+<text x='1278' y='904' font-size='20' font-weight='700' fill='#2f6fb0' text-anchor='middle' dominant-baseline='central'>−</text>
+<rect x='844' y='108' width='52' height='22' rx='5' fill='#c9ccd2' stroke='#1d1f24' stroke-width='1.5'/>
+<rect x='720' y='120' width='300' height='596' rx='8' fill='#eef0f3' stroke='#1d1f24' stroke-width='2'/>
+<rect x='732' y='186' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='735.5' y='189.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='192' text-anchor='start' dominant-baseline='central'><tspan font-size='13' font-weight='400' fill='#b3b8c0'>RST</tspan></text>
+<rect x='747' y='209' width='38.2' height='22' rx='3' fill='#ffe94a' stroke='none' stroke-width='0'/>
+<rect x='732' y='214' width='12' height='12' rx='2' fill='#1d1f24'/>
+<rect x='735.5' y='217.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='220' text-anchor='start' dominant-baseline='central'><tspan font-size='14' font-weight='700' fill='#1d1f24'>3V3</tspan></text>
+<rect x='732' y='242' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='735.5' y='245.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='248' text-anchor='start' dominant-baseline='central'><tspan font-size='13' font-weight='400' fill='#b3b8c0'>NC</tspan></text>
+<rect x='747' y='265' width='38.2' height='22' rx='3' fill='#ffe94a' stroke='none' stroke-width='0'/>
+<rect x='732' y='270' width='12' height='12' rx='2' fill='#1d1f24'/>
+<rect x='735.5' y='273.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='276' text-anchor='start' dominant-baseline='central'><tspan font-size='14' font-weight='700' fill='#1d1f24'>GND</tspan></text>
+<rect x='732' y='298' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='735.5' y='301.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='304' text-anchor='start' dominant-baseline='central'><tspan font-size='13' font-weight='400' fill='#b3b8c0'>NC</tspan></text>
+<rect x='747' y='321' width='38.2' height='22' rx='3' fill='#ffe94a' stroke='none' stroke-width='0'/>
+<rect x='732' y='326' width='12' height='12' rx='2' fill='#1d1f24'/>
+<rect x='735.5' y='329.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='332' text-anchor='start' dominant-baseline='central'><tspan font-size='14' font-weight='700' fill='#1d1f24'>SCK</tspan><tspan font-size='10.5' font-weight='400' fill='#6b6e73'> GPIO17 </tspan></text>
+<rect x='747' y='349' width='28.8' height='22' rx='3' fill='#ffe94a' stroke='none' stroke-width='0'/>
+<rect x='732' y='354' width='12' height='12' rx='2' fill='#1d1f24'/>
+<rect x='735.5' y='357.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='360' text-anchor='start' dominant-baseline='central'><tspan font-size='14' font-weight='700' fill='#1d1f24'>MO</tspan><tspan font-size='10.5' font-weight='400' fill='#6b6e73'> GPIO15 </tspan></text>
+<rect x='747' y='377' width='28.8' height='22' rx='3' fill='#ffe94a' stroke='none' stroke-width='0'/>
+<rect x='732' y='382' width='12' height='12' rx='2' fill='#1d1f24'/>
+<rect x='735.5' y='385.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='388' text-anchor='start' dominant-baseline='central'><tspan font-size='14' font-weight='700' fill='#1d1f24'>MI</tspan><tspan font-size='10.5' font-weight='400' fill='#6b6e73'> GPIO16 </tspan></text>
+<rect x='732' y='410' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='735.5' y='413.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='416' text-anchor='start' dominant-baseline='central'><tspan font-size='13' font-weight='400' fill='#6b6e73'>SCL</tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO2 </tspan><tspan font-size='11' font-weight='400' fill='#6b6e73'> · camera</tspan></text>
+<rect x='732' y='438' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='735.5' y='441.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='444' text-anchor='start' dominant-baseline='central'><tspan font-size='13' font-weight='400' fill='#6b6e73'>SDA</tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO1 </tspan><tspan font-size='11' font-weight='400' fill='#6b6e73'> · camera</tspan></text>
+<rect x='732' y='466' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='735.5' y='469.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='472' text-anchor='start' dominant-baseline='central'><tspan font-size='13' font-weight='400' fill='#6b6e73'>D9</tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO0 </tspan><tspan font-size='11' font-weight='400' fill='#6b6e73'> · boot</tspan></text>
+<rect x='747' y='489' width='28.8' height='22' rx='3' fill='#ffe94a' stroke='none' stroke-width='0'/>
+<rect x='732' y='494' width='12' height='12' rx='2' fill='#1d1f24'/>
+<rect x='735.5' y='497.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='500' text-anchor='start' dominant-baseline='central'><tspan font-size='14' font-weight='700' fill='#1d1f24'>D7</tspan><tspan font-size='10.5' font-weight='400' fill='#6b6e73'> GPIO9 </tspan></text>
+<rect x='747' y='517' width='28.8' height='22' rx='3' fill='#ffe94a' stroke='none' stroke-width='0'/>
+<rect x='732' y='522' width='12' height='12' rx='2' fill='#1d1f24'/>
+<rect x='735.5' y='525.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='528' text-anchor='start' dominant-baseline='central'><tspan font-size='14' font-weight='700' fill='#1d1f24'>D6</tspan><tspan font-size='10.5' font-weight='400' fill='#6b6e73'> GPIO18 </tspan></text>
+<rect x='732' y='550' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='735.5' y='553.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='556' text-anchor='start' dominant-baseline='central'><tspan font-size='13' font-weight='400' fill='#6b6e73'>D5</tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO7 </tspan><tspan font-size='11' font-weight='400' fill='#6b6e73'> · camera</tspan></text>
+<rect x='747' y='573' width='28.8' height='22' rx='3' fill='#ffe94a' stroke='none' stroke-width='0'/>
+<rect x='732' y='578' width='12' height='12' rx='2' fill='#1d1f24'/>
+<rect x='735.5' y='581.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='584' text-anchor='start' dominant-baseline='central'><tspan font-size='14' font-weight='700' fill='#1d1f24'>D3</tspan><tspan font-size='10.5' font-weight='400' fill='#6b6e73'> GPIO38 </tspan></text>
+<rect x='732' y='606' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='735.5' y='609.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='612' text-anchor='start' dominant-baseline='central'><tspan font-size='13' font-weight='400' fill='#6b6e73'>D2</tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO3 </tspan><tspan font-size='11' font-weight='400' fill='#6b6e73'> · boot</tspan></text>
+<rect x='732' y='634' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='735.5' y='637.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='640' text-anchor='start' dominant-baseline='central'><tspan font-size='13' font-weight='400' fill='#6b6e73'>TX</tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO43 </tspan><tspan font-size='11' font-weight='400' fill='#6b6e73'> · serial</tspan></text>
+<rect x='732' y='662' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='735.5' y='665.5' width='5' height='5' fill='#ffffff'/>
+<text x='752' y='668' text-anchor='start' dominant-baseline='central'><tspan font-size='13' font-weight='400' fill='#6b6e73'>RX</tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO44 </tspan><tspan font-size='11' font-weight='400' fill='#6b6e73'> · serial</tspan></text>
+<rect x='954.8' y='293' width='38.2' height='22' rx='3' fill='#ffe94a' stroke='none' stroke-width='0'/>
+<rect x='996' y='298' width='12' height='12' rx='2' fill='#1d1f24'/>
+<rect x='999.5' y='301.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='304' text-anchor='end' dominant-baseline='central'><tspan font-size='10.5' font-weight='400' fill='#6b6e73'> 5 V in/out </tspan><tspan font-size='14' font-weight='700' fill='#1d1f24'>VCC</tspan></text>
+<rect x='996' y='326' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='999.5' y='329.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='332' text-anchor='end' dominant-baseline='central'><tspan font-size='11' font-weight='400' fill='#6b6e73'>USB · </tspan><tspan font-size='13' font-weight='400' fill='#6b6e73'>D+</tspan></text>
+<rect x='996' y='354' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='999.5' y='357.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='360' text-anchor='end' dominant-baseline='central'><tspan font-size='11' font-weight='400' fill='#6b6e73'>USB · </tspan><tspan font-size='13' font-weight='400' fill='#6b6e73'>D−</tspan></text>
+<rect x='996' y='382' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='999.5' y='385.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='388' text-anchor='end' dominant-baseline='central'><tspan font-size='11' font-weight='400' fill='#6b6e73'>button · </tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO47 </tspan><tspan font-size='13' font-weight='400' fill='#6b6e73'>D14</tspan></text>
+<rect x='996' y='410' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='999.5' y='413.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='416' text-anchor='end' dominant-baseline='central'><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO11 </tspan><tspan font-size='13' font-weight='400' fill='#b3b8c0'>A5</tspan></text>
+<rect x='996' y='438' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='999.5' y='441.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='444' text-anchor='end' dominant-baseline='central'><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO10 </tspan><tspan font-size='13' font-weight='400' fill='#b3b8c0'>A4</tspan></text>
+<rect x='996' y='466' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='999.5' y='469.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='472' text-anchor='end' dominant-baseline='central'><tspan font-size='11' font-weight='400' fill='#6b6e73'>camera · </tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO8 </tspan><tspan font-size='13' font-weight='400' fill='#6b6e73'>A3</tspan></text>
+<rect x='996' y='494' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='999.5' y='497.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='500' text-anchor='end' dominant-baseline='central'><tspan font-size='11' font-weight='400' fill='#6b6e73'>camera · </tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO6 </tspan><tspan font-size='13' font-weight='400' fill='#6b6e73'>A2</tspan></text>
+<rect x='996' y='522' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='999.5' y='525.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='528' text-anchor='end' dominant-baseline='central'><tspan font-size='11' font-weight='400' fill='#6b6e73'>camera · </tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO5 </tspan><tspan font-size='13' font-weight='400' fill='#6b6e73'>A1</tspan></text>
+<rect x='996' y='550' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='999.5' y='553.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='556' text-anchor='end' dominant-baseline='central'><tspan font-size='11' font-weight='400' fill='#6b6e73'>camera · </tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO4 </tspan><tspan font-size='13' font-weight='400' fill='#6b6e73'>A0</tspan></text>
+<rect x='996' y='578' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='999.5' y='581.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='584' text-anchor='end' dominant-baseline='central'><tspan font-size='11' font-weight='400' fill='#6b6e73'>LED · </tspan><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO21 </tspan><tspan font-size='13' font-weight='400' fill='#6b6e73'>D13</tspan></text>
+<rect x='954.8' y='601' width='38.2' height='22' rx='3' fill='#ffe94a' stroke='none' stroke-width='0'/>
+<rect x='996' y='606' width='12' height='12' rx='2' fill='#1d1f24'/>
+<rect x='999.5' y='609.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='612' text-anchor='end' dominant-baseline='central'><tspan font-size='10.5' font-weight='400' fill='#6b6e73'> GPIO12 </tspan><tspan font-size='14' font-weight='700' fill='#1d1f24'>D12</tspan></text>
+<rect x='996' y='634' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='999.5' y='637.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='640' text-anchor='end' dominant-baseline='central'><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO13 </tspan><tspan font-size='13' font-weight='400' fill='#b3b8c0'>D11</tspan></text>
+<rect x='996' y='662' width='12' height='12' rx='2' fill='#b3b8c0'/>
+<rect x='999.5' y='665.5' width='5' height='5' fill='#ffffff'/>
+<text x='988' y='668' text-anchor='end' dominant-baseline='central'><tspan font-size='10.5' font-weight='400' fill='#b3b8c0'> GPIO14 </tspan><tspan font-size='13' font-weight='400' fill='#b3b8c0'>D10</tspan></text>
+<path d='M738 220 L642 220' fill='none' stroke='#d79b00' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='738' cy='220' r='5' fill='#1d1f24'/>
+<path d='M738 276 L642 276' fill='none' stroke='#2b2b2b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='738' cy='276' r='5' fill='#1d1f24'/>
+<path d='M738 332 L642 332' fill='none' stroke='#2e9e5b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='738' cy='332' r='5' fill='#1d1f24'/>
+<path d='M738 360 L642 360' fill='none' stroke='#d6458a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='738' cy='360' r='5' fill='#1d1f24'/>
+<path d='M738 388 L642 388' fill='none' stroke='#7a5cc7' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='738' cy='388' r='5' fill='#1d1f24'/>
+<path d='M738 500 L642 500' fill='none' stroke='#139a9a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='738' cy='500' r='5' fill='#1d1f24'/>
+<path d='M738 528 L642 528' fill='none' stroke='#e8892b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='738' cy='528' r='5' fill='#1d1f24'/>
+<path d='M738 584 L642 584' fill='none' stroke='#2f6fb0' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='738' cy='584' r='5' fill='#1d1f24'/>
+<path d='M1002 304 L1098 304' fill='none' stroke='#d1453b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='9 6'/><circle cx='1002' cy='304' r='5' fill='#1d1f24'/>
+<path d='M1002 612 L1098 612' fill='none' stroke='#1d1f24' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='1002' cy='612' r='5' fill='#1d1f24'/>
+<path d='M316 874 L316 766 L302 766' fill='none' stroke='#d1453b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='316' cy='874' r='5' fill='#1d1f24'/>
+<path d='M540 874 L540 766 L526 766' fill='none' stroke='#d1453b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='9 6'/><circle cx='540' cy='874' r='5' fill='#1d1f24'/>
+<path d='M988 874 L988 766 L974 766' fill='none' stroke='#d1453b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='988' cy='874' r='5' fill='#1d1f24'/>
+<path d='M1240 874 L1240 766 L1226 766' fill='none' stroke='#d1453b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='1240' cy='874' r='5' fill='#1d1f24'/>
+<path d='M288 904 L288 808 L274 808' fill='none' stroke='#2b2b2b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='288' cy='904' r='5' fill='#1d1f24'/>
+<path d='M512 904 L512 808 L498 808' fill='none' stroke='#2b2b2b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='512' cy='904' r='5' fill='#1d1f24'/>
+<path d='M736 904 L736 808 L722 808' fill='none' stroke='#2b2b2b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='736' cy='904' r='5' fill='#1d1f24'/>
+<path d='M960 904 L960 808 L946 808' fill='none' stroke='#2b2b2b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='960' cy='904' r='5' fill='#1d1f24'/>
+<path d='M1184 904 L1184 808 L1170 808' fill='none' stroke='#2b2b2b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='1184' cy='904' r='5' fill='#1d1f24'/>
+<text x='40' y='38' font-size='22' font-weight='700' fill='#1d1f24' text-anchor='start' dominant-baseline='central'>Node · every wire at once: check this before running from the adapter</text>
+<text x='40' y='64' font-size='14' font-weight='400' fill='#6b6e73' text-anchor='start' dominant-baseline='central'>17 wires and C1. Running from the adapter: wire 11 in, USB out. USB plugged in: wire 11 out, always.</text>
+<text x='1316' y='30' font-size='13' font-weight='400' fill='#6b6e73' text-anchor='end' dominant-baseline='central'>Each pill = one jumper on that pin: number, colour, other end</text>
+<text x='1316' y='51' font-size='13' font-weight='400' fill='#6b6e73' text-anchor='end' dominant-baseline='central'>Dashed = wire 11: only while USB is unplugged</text>
+<text x='1316' y='72' font-size='13' font-weight='400' fill='#6b6e73' text-anchor='end' dominant-baseline='central'>Never wire a pin marked camera, boot, serial or USB</text>
+<text x='80' y='952' font-size='13' font-weight='700' fill='#1d1f24' text-anchor='start' dominant-baseline='central'>Breadboard power rails:  + row (red line) = 5 V   ·   − row (blue line) = GND</text>
+<text x='80' y='972' font-size='12' font-weight='400' fill='#6b6e73' text-anchor='start' dominant-baseline='central'>Fed by the DC jack (wires 16, 17). If the rail is split in the middle, bridge the gap with a short jumper.</text>
+<text x='870' y='94' font-size='11' font-weight='400' fill='#6b6e73' text-anchor='middle' dominant-baseline='central'>USB-C</text>
+<text x='870' y='146' font-size='16' font-weight='700' fill='#1d1f24' text-anchor='middle' dominant-baseline='central'>FireBeetle 2 ESP32-S3</text>
+<text x='870' y='166' font-size='11.5' font-weight='400' fill='#6b6e73' text-anchor='middle' dominant-baseline='central'>every used pin is highlighted</text>
+<text x='870' y='704' font-size='10.5' font-weight='400' fill='#6b6e73' text-anchor='middle' dominant-baseline='central'>OV2640 camera on its ribbon: no wires</text>
+<rect x='410' y='207.5' width='232' height='25' rx='12.5' fill='#ffffff' stroke='#d79b00' stroke-width='2.2'/>
+<circle cx='425' cy='220' r='9.5' fill='#d79b00' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='425' y='220.5' font-size='11' font-weight='700' fill='#1d1f24' text-anchor='middle' dominant-baseline='central'>6</text>
+<text x='441' y='220' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>VL53L1X VCC</tspan><tspan font-size='11' font-weight='400' fill='#6b6e73'>  3.3 V</tspan></text>
+<rect x='410' y='263.5' width='232' height='25' rx='12.5' fill='#ffffff' stroke='#2b2b2b' stroke-width='2.2'/>
+<circle cx='425' cy='276' r='9.5' fill='#2b2b2b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='425' y='276.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>12</text>
+<text x='441' y='276' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>− rail</tspan></text>
+<rect x='410' y='319.5' width='232' height='25' rx='12.5' fill='#ffffff' stroke='#2e9e5b' stroke-width='2.2'/>
+<circle cx='425' cy='332' r='9.5' fill='#2e9e5b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='425' y='332.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>1</text>
+<text x='441' y='332' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>LD2410 TX</tspan></text>
+<rect x='410' y='347.5' width='232' height='25' rx='12.5' fill='#ffffff' stroke='#d6458a' stroke-width='2.2'/>
+<circle cx='425' cy='360' r='9.5' fill='#d6458a' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='425' y='360.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>10</text>
+<text x='441' y='360' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>VL53L1X GPIO1</tspan><tspan font-size='11' font-weight='400' fill='#6b6e73'>  optional</tspan></text>
+<rect x='410' y='375.5' width='232' height='25' rx='12.5' fill='#ffffff' stroke='#7a5cc7' stroke-width='2.2'/>
+<circle cx='425' cy='388' r='9.5' fill='#7a5cc7' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='425' y='388.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>3</text>
+<text x='441' y='388' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>LD2410 OUT</tspan></text>
+<rect x='410' y='487.5' width='232' height='25' rx='12.5' fill='#ffffff' stroke='#139a9a' stroke-width='2.2'/>
+<circle cx='425' cy='500' r='9.5' fill='#139a9a' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='425' y='500.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>9</text>
+<text x='441' y='500' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>VL53L1X SDA</tspan></text>
+<rect x='410' y='515.5' width='232' height='25' rx='12.5' fill='#ffffff' stroke='#e8892b' stroke-width='2.2'/>
+<circle cx='425' cy='528' r='9.5' fill='#e8892b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='425' y='528.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>2</text>
+<text x='441' y='528' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>LD2410 RX</tspan></text>
+<rect x='410' y='571.5' width='232' height='25' rx='12.5' fill='#ffffff' stroke='#2f6fb0' stroke-width='2.2'/>
+<circle cx='425' cy='584' r='9.5' fill='#2f6fb0' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='425' y='584.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>8</text>
+<text x='441' y='584' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>VL53L1X SCL</tspan></text>
+<rect x='1098' y='291.5' width='232' height='25' rx='12.5' fill='#ffffff' stroke='#d1453b' stroke-width='2.2'/>
+<circle cx='1113' cy='304' r='9.5' fill='#d1453b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='1113' y='304.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>11</text>
+<text x='1129' y='304' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>+ rail (5 V in)</tspan><tspan font-size='11' font-weight='400' fill='#6b6e73'>  only with USB unplugged</tspan></text>
+<rect x='1098' y='599.5' width='232' height='25' rx='12.5' fill='#ffffff' stroke='#1d1f24' stroke-width='2.2'/>
+<circle cx='1113' cy='612' r='9.5' fill='#ffffff' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='1113' y='612.5' font-size='11' font-weight='700' fill='#1d1f24' text-anchor='middle' dominant-baseline='central'>13</text>
+<text x='1129' y='612' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>servo S (orange)</tspan></text>
+<rect x='132' y='753.5' width='170' height='25' rx='12.5' fill='#ffffff' stroke='#d1453b' stroke-width='2.2'/>
+<circle cx='147' cy='766' r='9.5' fill='#d1453b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='147' y='766.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>4</text>
+<text x='163' y='766' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>LD2410 VCC</tspan></text>
+<rect x='356' y='753.5' width='170' height='25' rx='12.5' fill='#ffffff' stroke='#d1453b' stroke-width='2.2'/>
+<circle cx='371' cy='766' r='9.5' fill='#d1453b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='371' y='766.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>11</text>
+<text x='387' y='766' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>FireBeetle VCC</tspan></text>
+<rect x='804' y='753.5' width='170' height='25' rx='12.5' fill='#ffffff' stroke='#d1453b' stroke-width='2.2'/>
+<circle cx='819' cy='766' r='9.5' fill='#d1453b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='819' y='766.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>14</text>
+<text x='835' y='766' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>servo +</tspan></text>
+<rect x='1056' y='753.5' width='170' height='25' rx='12.5' fill='#ffffff' stroke='#d1453b' stroke-width='2.2'/>
+<circle cx='1071' cy='766' r='9.5' fill='#d1453b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='1071' y='766.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>16</text>
+<text x='1087' y='766' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>DC jack +</tspan></text>
+<rect x='104' y='795.5' width='170' height='25' rx='12.5' fill='#ffffff' stroke='#2b2b2b' stroke-width='2.2'/>
+<circle cx='119' cy='808' r='9.5' fill='#2b2b2b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='119' y='808.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>12</text>
+<text x='135' y='808' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>FireBeetle GND</tspan></text>
+<rect x='328' y='795.5' width='170' height='25' rx='12.5' fill='#ffffff' stroke='#2b2b2b' stroke-width='2.2'/>
+<circle cx='343' cy='808' r='9.5' fill='#2b2b2b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='343' y='808.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>7</text>
+<text x='359' y='808' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>VL53L1X GND</tspan></text>
+<rect x='552' y='795.5' width='170' height='25' rx='12.5' fill='#ffffff' stroke='#2b2b2b' stroke-width='2.2'/>
+<circle cx='567' cy='808' r='9.5' fill='#2b2b2b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='567' y='808.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>5</text>
+<text x='583' y='808' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>LD2410 GND</tspan></text>
+<rect x='776' y='795.5' width='170' height='25' rx='12.5' fill='#ffffff' stroke='#2b2b2b' stroke-width='2.2'/>
+<circle cx='791' cy='808' r='9.5' fill='#2b2b2b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='791' y='808.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>15</text>
+<text x='807' y='808' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>servo −</tspan></text>
+<rect x='1000' y='795.5' width='170' height='25' rx='12.5' fill='#ffffff' stroke='#2b2b2b' stroke-width='2.2'/>
+<circle cx='1015' cy='808' r='9.5' fill='#2b2b2b' stroke='#1d1f24' stroke-width='1.2'/>
+<text x='1015' y='808.5' font-size='11' font-weight='700' fill='#ffffff' text-anchor='middle' dominant-baseline='central'>17</text>
+<text x='1031' y='808' text-anchor='start' dominant-baseline='central'><tspan font-size='12.5' font-weight='700' fill='#1d1f24'>DC jack −</tspan></text>
+<text x='40' y='640' font-size='12.5' font-weight='700' fill='#1d1f24' text-anchor='start' dominant-baseline='central'>C1 1000 µF stands across the</text>
+<text x='40' y='658' font-size='12.5' font-weight='400' fill='#6b6e73' text-anchor='start' dominant-baseline='central'>rails right beside wires 14 and 15:</text>
+<text x='40' y='676' font-size='12.5' font-weight='400' fill='#6b6e73' text-anchor='start' dominant-baseline='central'>long leg in +, striped leg in −.</text>
+<text x='40' y='694' font-size='12.5' font-weight='400' fill='#6b6e73' text-anchor='start' dominant-baseline='central'>Any hole in a row works: each row</text>
+<text x='40' y='712' font-size='12.5' font-weight='400' fill='#6b6e73' text-anchor='start' dominant-baseline='central'>is one long wire.</text>
+</svg>
