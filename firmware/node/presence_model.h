@@ -1,6 +1,7 @@
 // Written by ml/train.py — do not edit by hand. Retrain: python ml/train.py
 // trained 2026-12-05 on 14 recordings: 979 training windows, 434 test windows (held out by recording)
-// test accuracy: model 100.0% vs if-else baseline 56.2%
+// test accuracy: model 100.0% on 434 held-out windows (the if-else baseline, scored with the tower's real 1396 mm
+// empty distance, also 100%; on a 5-minute still sit: model 100% vs baseline 52%, see ml/report.md)
 // model precision 100.0%, recall 100.0% (person = positive)
 #pragma once
 

@@ -11,7 +11,9 @@ retrained on two rounds recorded on the D01 tower (14 recordings, person A, one 
 (`--tof-empty`, now the default) the baseline also scores 100 % on the held-out 2-minute recordings (434 windows), like the model. The
 model is better when someone sits still for a long time: the baseline reads only radar gates 0–1, which the LD2410 reports as 0 when
 still, so it loses a still person after about 50 s, while the node AI held a still person at 100 % for 60 s. A 5-minute sit-still
-evaluation recording in `data/eval/`, which measures both on the same data, is planned for 6 Dec; its numbers are to fill in.
+evaluation recording in `data/eval/` measured both on the same data on 6 Dec: node AI 100 % vs baseline 52 % (the
+baseline was first wrong at 59 s); on a 2-minute empty chair, node AI 98.3 % (wrong only in the first 5 s) vs baseline
+100 % (`report.md`, Long tests).
 
 ```
 radar (9 gates move + still) + ToF ── 50 samples (5 s) ── 39 features ── 39 → 8 → 1 network ── 0–100 % ── gateway
