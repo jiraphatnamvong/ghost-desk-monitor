@@ -1,5 +1,10 @@
-# Secrets: copy secrets.h.example to secrets.h and fill it in on your own machine
+# Wi-Fi passwords, Supabase keys and the Discord webhook URL never go in the repo (course rule, E5).
+# Copy secrets.h.example to secrets.h and fill it in on your own machine.
 secrets.h
+**/secrets.h
+
+# The dashboard config holds the Supabase URL and anon key: keep it local (copy config.example.js)
+dashboard/config.js
 
 # Kept local: payment slips, the proposal copy with student IDs, the course brief
 docs/receipts/
@@ -8,12 +13,25 @@ docs/course-brief/
 
 # Build output
 build/
+.build/
+firmware/*/build/
 *.bin
 *.elf
 
-# Editors and OS
+# Raw 10 Hz samples from long system runs (tools/record_run.py): too big for git
+logs/raw/
+
+# Print source page the desk-setup print script writes next to a sheet
+docs/desk-setup/*-a4.html
+
+# Python cache
+__pycache__/
+
+# Local tooling, editors and OS
+.claude/
+.impeccable/review/
+.impeccable/mocks/
 .vscode/
 .idea/
-.claude/
 .DS_Store
 Thumbs.db
