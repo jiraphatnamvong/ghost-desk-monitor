@@ -11,7 +11,8 @@ servo, asks the Claude API about one photo only when it must decide whether only
 Discord at minute 20 and releases the desk at minute 30. Everything goes to Supabase and a live dashboard.
 
 - Live dashboard: <https://ghost-desk-monitor.vercel.app>
-- The report, slides and video are submitted separately.
+- Video (4:57): <https://youtu.be/IU2kcUBNM3A>
+- The report and slides are submitted separately.
 
 ## System
 
@@ -36,15 +37,15 @@ Wiring maps: [node](docs/wiring/png/node-map.png) · [gateway](docs/wiring/png/g
 
 | Folder | What's inside |
 |---|---|
-| [`firmware/node`](firmware/node) | Desk node: 6 FreeRTOS tasks (comm, radar, out, tof, sign, camera), the radar OUT-pin interrupt, ESP-NOW with ACK and 3 retries, the presence network (`presence_ai.h`, `presence_model.h`) |
-| [`firmware/gateway`](firmware/gateway) | Gateway: desk state machine (`desk.cpp`), room sensors (`room.cpp`), cloud uplink with a 300-row offline buffer, HTTPS with certificate check, Claude photo check and Discord (`cloud.cpp`) |
+| [`firmware/node`](firmware/node) | Desk node: 6 FreeRTOS tasks (comm, radar, out, tof, sign, camera), the radar OUT-pin interrupt, ESP-NOW with ACK and 3 retries, a Wi-Fi guard that keeps the ESP-NOW channel when Wi-Fi drops, the presence network (`presence_ai.h`, `presence_model.h`) |
+| [`firmware/gateway`](firmware/gateway) | Gateway: desk state machine (`desk.cpp`), room sensors (`room.cpp`), cloud uplink with a 300-row offline buffer, the same Wi-Fi guard (`wifiGuard()` in `gateway.ino`), HTTPS with certificate check, Claude photo check and Discord (`cloud.cpp`) |
 | [`firmware/device-tests`](firmware/device-tests) | One PASS/FAIL test sketch per device |
 | [`firmware/node/protocol.h`](firmware/node/protocol.h) | The radio message format (same file in `firmware/gateway/`; `firmware/check-protocol.sh` checks they match) |
 | [`cloud`](cloud) | `schema.sql` (tables, row-level security, realtime) · `metrics.sql` (the report's numbers) |
 | [`dashboard`](dashboard) | The live web page: room map, a page per desk for the QR codes, staff view |
 | [`ml`](ml) | The presence AI: record labelled data (`record.py`), train and compare with the if-else baseline (`train.py`), results (`report.md`), the recordings (`data/`) |
 | [`tools`](tools) | `record_run.py` logs a whole-system run; `run_metrics.py` computes uptime, packet delivery and latency from it |
-| [`logs`](logs) | Device-test results and the 8-hour run |
+| [`logs`](logs) | Device-test results and the whole-system runs of 7 Dec (each with `results.md`) |
 
 ## Build and run
 
