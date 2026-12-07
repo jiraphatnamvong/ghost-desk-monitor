@@ -46,7 +46,7 @@ logs/system-runs/2026-11-25_day1/
 ### System runs
 
 The 7 Dec whole-system test, 97 min in four parts (gateway uptime 100%, packet delivery 99.6%: 6,146 of 6,173
-batches), and the Wi-Fi loss test. An 8 h overnight run on 6–7 Dec was dropped (team decision, 7 Dec): the room
+batches), the two-node run, and the Wi-Fi loss test. An 8 h overnight run on 6–7 Dec was dropped (team decision, 7 Dec): the room
 lights were off, so it did not represent a library.
 
 | Run | What it tested | Result |
@@ -55,6 +55,7 @@ lights were off, so it did not represent a library.
 | [2026-12-07_block-a-node2](system-runs/2026-12-07_block-a-node2/) | part 2, 20 min: node log while seated and 3 leave-and-return cycles | 100% delivery; node keeps sending during photos (E1) |
 | [2026-12-07_wifi-qr](system-runs/2026-12-07_wifi-qr/) | part 3, 24 min: AWAY, Discord warning, release | 98.5% delivery |
 | [2026-12-07_demo-15min](system-runs/2026-12-07_demo-15min/) | part 4, timed test of the node AI (11 min) | 93.0% of samples right; desk state right in every phase |
+| [2026-12-07_d02-demo](system-runs/2026-12-07_d02-demo/) | two nodes on one gateway: D01 and D02 together (10:40-10:52), then D01 edge cases A1-A3 | D02 712 batches, 0 lost; each desk kept its own state; A1, A2 pass |
 | [2026-12-07_wifi-loss](system-runs/2026-12-07_wifi-loss/) | internet cut, before the fix | **fail**: desk OFFLINE after 12 s |
 | [2026-12-07_wifi-loss-fix](system-runs/2026-12-07_wifi-loss-fix/) | internet cut 166 s, with `wifiGuard()` | **pass**: desk kept changing state; 13/13 rows uploaded after |
 

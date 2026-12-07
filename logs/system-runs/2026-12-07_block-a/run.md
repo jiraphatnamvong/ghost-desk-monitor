@@ -8,7 +8,7 @@
 
 ## What was done
 
-Continues an earlier D02 demo log, not kept here (that logger ended at 11:10 and switched demo off; this one switched it back on at
+Continues `2026-12-07_d02-demo` (that logger ended at 11:10 and switched demo off; this one switched it back on at
 11:10:56). Gateway on the laptop's USB, D01 on its adapter, D02 unplugged. The tester did not note a start time per
 edge case; the rows below are matched to the desk's state changes.
 
