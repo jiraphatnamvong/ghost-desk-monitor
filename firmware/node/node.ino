@@ -1,4 +1,4 @@
-// Ghost-Desk sensor node: FireBeetle 2 ESP32-S3 + OV2640, HLK-LD2410, VL53L1X, TD-7120MG servo.
+// Ghost-Desk sensor node: FireBeetle 2 ESP32-S3 + OV3660, HLK-LD2410, VL53L1X, TD-7120MG servo.
 //
 // Senses, scores and acts; the gateway decides. Reads the radar and the ToF 10 times a second, runs its own
 // presence AI on the last 5 s (presence_ai.h, E7) and puts the score in every batch, sends one
@@ -6,8 +6,9 @@
 // takes one photo when asked (CMD_SNAP), POSTing it to the gateway over the local Wi-Fi.
 //
 // FreeRTOS tasks (E1):
-//   radarTask  high  parses LD2410 frames; the OUT-pin ISR wakes it through a semaphore (E2)
-//   tofTask    mid   every 100 ms: one ToF reading + the latest radar frame -> sampleQ
+//   radarTask  high  parses LD2410 frames; zeros the frame when none arrives for STALE_MS
+//   outTask    high  blocks on the OUT-pin ISR's semaphore (E2), then asks commTask to send at once
+//   tofTask    mid   every 100 ms: one ToF reading (0 when none for STALE_MS) + the latest radar frame -> sampleQ
 //   commTask   high  10 samples (or an OUT edge) -> one batch -> ESP-NOW, retry <= 3 (E4)
 //   signTask   mid   signQ -> servo PWM, stops the pulses after SERVO_HOLD_MS (M7)
 //   cameraTask low   snapQ -> JPEG -> HTTP POST to the gateway
@@ -132,9 +133,15 @@ static void onSent(const esp_now_send_info_t *, esp_now_send_status_t status) {
 // gate 0 (a constant "move 100" here), which keeps every desk IN_USE. So check every few seconds and turn
 // engineering mode back on whenever it is off.
 #define RADAR_MODE_CHECK_MS 3000
+// A sensor that stops answering (loose wire, crash) must not freeze its last value: a frozen "seated" reading
+// keeps a desk IN_USE forever. After STALE_MS with no new reading, send "nothing": a zero radar frame, 0 mm ToF.
+// The model treats both as "no person" (checked 7 Dec: dead radar -> 0.3 %, ToF all missing -> 1.9 % on an empty desk).
+#define STALE_MS 1000
 
 static void radarTask(void *) {
   uint32_t lastModeCheck = millis();
+  uint32_t lastFrame = millis();
+  bool zeroed = false;
   uint32_t fixes = 0;
   for (;;) {
     if (g_radarOk && millis() - lastModeCheck >= RADAR_MODE_CHECK_MS) {
@@ -156,21 +163,39 @@ static void radarTask(void *) {
       xSemaphoreTake(g_radarMutex, portMAX_DELAY);
       g_radar = f;
       xSemaphoreGive(g_radarMutex);
+      lastFrame = millis();
+      zeroed = false;
+    } else if (!zeroed && millis() - lastFrame > STALE_MS) {
+      xSemaphoreTake(g_radarMutex, portMAX_DELAY);
+      g_radar = RadarFrame{};
+      xSemaphoreGive(g_radarMutex);
+      zeroed = true;
+      Serial.println("[radar] no frame for 1 s: sending zeros until it answers again");
     }
-    // Someone arrived or left: tell commTask to send what it has instead of waiting for 10 samples.
-    if (xSemaphoreTake(g_outSem, 0) == pdTRUE) g_flush = true;
     vTaskDelay(pdMS_TO_TICKS(5));
+  }
+}
+
+// E2: the radar's OUT pin flips when presence starts or ends. The ISR gives g_outSem; this task sleeps on it
+// (no polling, no timeout) and asks commTask to send the partial batch now instead of waiting for 10 samples.
+static void outTask(void *) {
+  for (;;) {
+    if (xSemaphoreTake(g_outSem, portMAX_DELAY) == pdTRUE) g_flush = true;
   }
 }
 
 static void tofTask(void *) {
   uint16_t lastMm = 0;
+  uint32_t lastNew = millis();
   TickType_t wake = xTaskGetTickCount();
   for (;;) {
     vTaskDelayUntil(&wake, pdMS_TO_TICKS(100));
     if (g_tofOk && tof.dataReady()) {
       tof.read(false);
       lastMm = (tof.ranging_data.range_status == VL53L1X::RangeValid) ? tof.ranging_data.range_mm : 0;
+      lastNew = millis();
+    } else if (millis() - lastNew > STALE_MS) {
+      lastMm = 0;  // no new reading for 1 s: say "no reading", don't repeat the old one
     }
     Sample s;
     s.ms = millis();
@@ -451,6 +476,7 @@ void setup() {
 
   xTaskCreatePinnedToCore(commTask, "comm", 6144, nullptr, 4, &g_commTask, 1);
   xTaskCreatePinnedToCore(radarTask, "radar", 4096, nullptr, 4, nullptr, 1);
+  xTaskCreatePinnedToCore(outTask, "out", 2048, nullptr, 4, nullptr, 1);
   xTaskCreatePinnedToCore(tofTask, "tof", 4096, nullptr, 3, nullptr, 1);
   xTaskCreatePinnedToCore(signTask, "sign", 3072, nullptr, 3, nullptr, 1);
   xTaskCreatePinnedToCore(cameraTask, "camera", 8192, nullptr, 1, nullptr, 0);
