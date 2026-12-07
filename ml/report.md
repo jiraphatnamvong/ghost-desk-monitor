@@ -1,6 +1,6 @@
 # Presence model report
 
-Written by `ml/train.py` on 2026-12-06. Retrain after recording more data: `python ml/train.py`.
+Written by `ml/train.py` on 2026-12-07. Retrain after recording more data: `python ml/train.py`.
 
 | | Model (node, 39 → 8 → 1) | If-else baseline (gateway) |
 |---|---|---|

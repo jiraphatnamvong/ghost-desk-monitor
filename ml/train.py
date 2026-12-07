@@ -39,6 +39,12 @@ PERSON = {"person": 1, "empty": 0, "nearby": 0}
 NEAR_GATES, STILL_ON, MOVE_ON, TOF_DROP = 2, 25, 30, 150
 TOF_EMPTY = 1396
 NODE_AI_PERSON_PCT, GD_AI_NONE = 50, 255  # gateway config.h / protocol.h: the node's score that counts as "seated"
+# Missing ToF readings (0 mm) must not decide the answer. In the first recordings the ToF almost never missed, so
+# feature 36 (share of valid readings) had sigma 0.0068 and 30 % missing became -44 sigma: on 7 Dec 04:15 that alone
+# turned an empty desk IN_USE for 3 h (logs/system-runs/2026-12-06_8h/run.md). So each training window also gets
+# TOF_DROP_COPIES copies with a random 5-100 % of its ToF readings set to 0, same label, and no feature's sigma may be
+# below SIGMA_FLOOR. Test windows are never changed.
+TOF_DROP_COPIES, SIGMA_FLOOR = 2, 0.02
 # Long test recordings (record.py --eval) go in <data>/eval/: scored, never trained on.
 
 
@@ -78,6 +84,21 @@ def windows(move, still, tof, start, stop):
     for s in range(start, stop - WINDOW + 1, STRIDE):
         e = s + WINDOW
         yield features(move[s:e], still[s:e], tof[s:e]), baseline(move[s:e], still[s:e], tof[s:e])
+
+
+def drop_tof(tof, share, rng):
+    """A copy of a window's ToF readings with about `share` of them set to 0 (no valid reading)."""
+    t = tof.copy()
+    t[rng.random(len(t)) < share] = 0
+    return t
+
+
+def windows_tof_dropped(move, still, tof, start, stop, rng):
+    for s in range(start, stop - WINDOW + 1, STRIDE):
+        e = s + WINDOW
+        for _ in range(TOF_DROP_COPIES):
+            t = drop_tof(tof[s:e], rng.uniform(0.05, 1.0), rng)
+            yield features(move[s:e], still[s:e], t), baseline(move[s:e], still[s:e], t)
 
 
 def evaluate(path, params, mu, sigma):
@@ -124,6 +145,7 @@ def build(files):
         by_label.setdefault(f.name.split("_")[0], []).append(f)
     split_by_file = all(len(v) >= 2 for k, v in by_label.items() if k in PERSON)
     train, test, notes = [], [], []
+    rng = np.random.default_rng(11)  # fixed: same data -> same model
     for label, fs in sorted(by_label.items()):
         if label not in PERSON:
             notes.append(f"skipped {len(fs)} file(s) with unknown label '{label}'")
@@ -140,9 +162,12 @@ def build(files):
             if split_by_file:
                 dest = test if f in test_files else train
                 dest += [(x, b, y, f.name) for x, b in windows(move, still, tof, 0, n)]
+                if f not in test_files:
+                    train += [(x, b, y, f.name) for x, b in windows_tof_dropped(move, still, tof, 0, n, rng)]
             else:
                 cut = int(n * 0.7)
                 train += [(x, b, y, f.name) for x, b in windows(move, still, tof, 0, cut)]
+                train += [(x, b, y, f.name) for x, b in windows_tof_dropped(move, still, tof, 0, cut, rng)]
                 test += [(x, b, y, f.name) for x, b in windows(move, still, tof, cut, n)]
     if not split_by_file:
         notes.append("fewer than 2 recordings of some label: tested on the last 30 % of each recording, NOT on unseen "
@@ -249,6 +274,7 @@ def main():
     mu = Xtr.mean(0)
     sigma = Xtr.std(0)
     sigma[sigma < 1e-3] = 1.0  # a feature that never changes in training must not blow up
+    sigma = np.maximum(sigma, SIGMA_FLOOR)  # nor one that almost never changes (see TOF_DROP_COPIES)
     params = train_mlp((Xtr - mu) / sigma, ytr.astype(float))
     m = scores(yte, (predict(params, (Xte - mu) / sigma) >= 0.5).astype(int))
     b = scores(yte, bte)
