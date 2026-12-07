@@ -8,7 +8,7 @@
 
 ## What was done
 
-Continues `2026-12-07_d02-demo` (that logger ended at 11:10 and switched demo off; this one switched it back on at
+Continues an earlier D02 demo log, not kept here (that logger ended at 11:10 and switched demo off; this one switched it back on at
 11:10:56). Gateway on the laptop's USB, D01 on its adapter, D02 unplugged. The tester did not note a start time per
 edge case; the rows below are matched to the desk's state changes.
 
@@ -24,4 +24,8 @@ edge case; the rows below are matched to the desk's state changes.
 
 ## Result
 
-(fill this in)
+Part 1 of the 7 Dec whole-system test (39 min of heartbeats). From `results.md`: gateway uptime **100%**, 0 restarts;
+D01 packet delivery **100%** (2,535 batches, 0 lost); state change to Supabase **1.08 s** on average (34 changes, max
+3.19 s, the one change over 3 s); 29 photo checks, all answered (person 20, empty 6, items_only 3). Every edge case
+above ended in the right desk state; the one fault found (the ToF stays dead after its power comes back) was fixed
+in `node.ino` the same day (`tofTask` sets the sensor up again after 5 s with no reading).

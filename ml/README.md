@@ -29,12 +29,9 @@ Needs Python 3.10+ with `numpy` and `pyserial` (`python -m pip install numpy pys
 
 ## Record, train, flash
 
-The node must sit where it will be used (its real mount: build guide part 10). Data from another position describes
-another desk. The first recordings, made on the bench on 18 Nov, are kept in `data/bench/` and are not used for
-training (`train.py` reads only the `.csv` files directly in `data/`). The other sub-folders are not trained on either:
-`data/desk-19nov/` (the 19 Nov desk recordings, made before the node moved; history only), `data/before-tower/` (a recording from
-20 Nov, before the tower was built) and `data/eval/` (new: long evaluation recordings, such as the 5-minute sit-still one, used
-only to measure the model and the baseline, never to train). Power only one node while recording, and keep the gateway on USB.
+The node must sit where it will be used (its real mount: the node tower on the desk). Data from another position describes
+another desk. `train.py` trains on the `.csv` files directly in `data/` (recorded on 5 Dec on the D01 tower) and never on
+`data/eval/`: long evaluation recordings, such as the 5-minute sit-still one, used only to measure the model and the baseline, never to train. Power only one node while recording, and keep the gateway on USB.
 
 ```bash
 python ml/record.py person sitting           # 2 min of someone seated

@@ -45,12 +45,18 @@ logs/system-runs/2026-11-25_day1/
 
 ### System runs
 
-| Run | Setup | What it tested | Result |
-|---|---|---|---|
-| [2026-11-18_run1](system-runs/2026-11-18_run1/) | bench, old wiring | walk-out, radar cold start | **FAIL**: radar stuck in basic mode after a cold start; fixed in `fix(node): keep the radar in engineering mode` |
-| [2026-11-18_run2](system-runs/2026-11-18_run2/) | bench, old wiring | the same walk-out, after the fix | **PASS**: away → photo → Claude `empty` (4.5 s) → FREE; back → IN_USE; 241 batches, 0 lost |
+The 7 Dec whole-system test, 97 min in four parts (gateway uptime 100%, packet delivery 99.6%: 6,146 of 6,173
+batches), and the Wi-Fi loss test. An 8 h overnight run on 6–7 Dec was dropped (team decision, 7 Dec): the room
+lights were off, so it did not represent a library.
 
-Data collection on the real setup: the whole-system runs of **7 Dec** (`system-runs/2026-12-07_*`), with the room lights on. An 8 h overnight run on 6–7 Dec was deleted (team decision, 7 Dec): the room lights were off, so it did not represent a library.
+| Run | What it tested | Result |
+|---|---|---|
+| [2026-12-07_block-a](system-runs/2026-12-07_block-a/) | part 1, 39 min: edge cases (walk behind the chair, bag on the chair, dark jacket, lights off, sensor power loss) | right end state in every case; 100% delivery; state to Supabase 1.08 s on average |
+| [2026-12-07_block-a-node2](system-runs/2026-12-07_block-a-node2/) | part 2, 20 min: node log while seated and 3 leave-and-return cycles | 100% delivery; node keeps sending during photos (E1) |
+| [2026-12-07_wifi-qr](system-runs/2026-12-07_wifi-qr/) | part 3, 24 min: AWAY, Discord warning, release | 98.5% delivery |
+| [2026-12-07_demo-15min](system-runs/2026-12-07_demo-15min/) | part 4, timed test of the node AI (11 min) | 93.0% of samples right; desk state right in every phase |
+| [2026-12-07_wifi-loss](system-runs/2026-12-07_wifi-loss/) | internet cut, before the fix | **fail**: desk OFFLINE after 12 s |
+| [2026-12-07_wifi-loss-fix](system-runs/2026-12-07_wifi-loss-fix/) | internet cut 166 s, with `wifiGuard()` | **pass**: desk kept changing state; 13/13 rows uploaded after |
 
 ### Device tests
 
