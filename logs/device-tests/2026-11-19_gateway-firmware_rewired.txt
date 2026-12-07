@@ -1,0 +1,14 @@
+# gateway firmware, 2026-11-19 22:54, gateway on COM8, USB only, after the gateway rewiring, firmware 14e2c0c
+# board reset through COM9 after upload, then 75 s of output, then the state command (node not powered)
+
+[boot] Ghost-Desk gateway, reset reason 1, PSRAM 8388608 bytes
+[wifi] joining <hotspot>.... ok
+[wifi] gateway MAC 3C:DC:75:5B:E4:08 ip=172.20.10.14 channel=6
+[desk] presence: the node's own AI model when it sends a score, else the if-else baseline
+[ota] ready: Arduino IDE -> Tools -> Port -> ghost-desk-gateway (network port)
+[boot] ready. Type help in the Serial Monitor.
+[room] SCD41 ok, BH1750 ok
+[room] {"co2_ppm":1063,"temp_c":24.7,"rh":58.7,"lux":79,"sound_level":115,"sound_peak":477}
+
+> state
+demo=off pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=151288 psram=8372424

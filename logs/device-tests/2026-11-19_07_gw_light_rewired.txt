@@ -1,0 +1,43 @@
+# device test 07, 2026-11-19 22:49, gateway on COM8, USB only, after the gateway rewiring, firmware 14e2c0c
+# board reset through COM9 after upload, so the whole test is captured
+
+==================================================
+ Device test 07/09: BH1750 light sensor (gateway)
+==================================================
+Wires: 1 VCC->+  2 GND->-  3 SCL->SCL bus  4 SDA->SDA bus  ADDR unwired (bus: 14->8, 15->9)
+Power: USB (rails are 3.3 V)
+
+[1/4] I2C: something answers       PASS  found: 0x23 0x62
+[2/4] BH1750 found                 PASS  found: 0x23 0x62 (BH1750 = 0x23; 0x62 is the air sensor, that's fine)
+[3/4] starts measuring             PASS  power on + continuous mode
+[4/4] first reading                PASS  80 lux
+RESULT: PASS
+
+LIVE: cover it with your hand (about 0), then shine a phone torch on it (thousands).
+      A lit room is about 200-500 lux.
+
+light      80 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      80 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      80 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|
+light      79 lux  |###########.............|

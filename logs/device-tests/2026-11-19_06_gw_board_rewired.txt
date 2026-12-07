@@ -1,0 +1,18 @@
+# device test 06, 2026-11-19 22:49, gateway on COM8, USB only, after the gateway rewiring, firmware 14e2c0c
+# board reset through COM9, so the whole test is captured
+
+==================================================
+ Device test 06/09: Waveshare ESP32-S3 board (gateway)
+==================================================
+Wires: none, USB-C cable only
+Power: USB
+
+[1/5] chip                         PASS  ESP32-S3
+[2/5] flash 8 MB                   PASS  8 MB
+[3/5] PSRAM 8 MB                   PASS  8 MB
+[4/5] PSRAM read/write             PASS  1 MB written and read back
+[5/5] Wi-Fi radio                  PASS  15 networks, strongest: <hotspot> -51 dBm
+RESULT: PASS
+
+MAC address: 3C:DC:75:5B:E4:08  <- write this down for later
+LIVE: the RGB LED cycles red, green, blue. Press BOOT: it prints here.

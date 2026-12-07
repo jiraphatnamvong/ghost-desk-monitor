@@ -1,0 +1,89 @@
+# node tower aim check, 2026-12-05, gateway on COM8 (USB), node D01 on USB only (adapter out), firmware as on main (ffa531e)
+# setup: the simplified tower (guide 10.1), parcel box size 2A standing on its 20 x 12 cm side (20 x 12 x 14 cm),
+#        breadboard on two velcro strips straight on the box front, bottom edge 6 cm above the desk, turned about 30 deg
+#        toward the chair; camera on foam tape above the board; hotspot switched from 5 GHz to 2.4 GHz first
+# commands sent from the laptop over serial; repeated "cam_hal: FB-OVF" lines removed (camera frames nobody read yet)
+# note: opening COM8 resets the gateway (reset reason 11); harmless
+
+## 1. before the hotspot fix: both boards fail to join (the hotspot was on 5 GHz, channel 149)
+[wifi] joining <hotspot>............................. FAILED (will keep retrying; ESP-NOW needs the hotspot's channel)
+[wifi] gateway MAC 3C:DC:75:5B:E4:08 ip=0.0.0.0 channel=5
+[room] SCD41 ok, BH1750 ok
+demo=off pending_rows=1 wifi=DOWN ch=12 ip=0.0.0.0 heap_internal=193624 psram=8374028
+
+## 2. node boot (COM7, before the gateway was plugged in)
+[boot] camera=ok tof=ok radar=ok
+[boot] sign pulses 500 / 1389 / 2278 us. Type help for commands.
+[status] node 1 · camera=ok tof=ok radar=ok (engineering mode) · wifi DOWN ch 4 · gateway not yet · face 2
+
+## 3. after the hotspot fix (2.4 GHz): linked
+[wifi] gateway MAC 3C:DC:75:5B:E4:08 ip=172.20.10.14 channel=6
+[desk] presence: the if-else baseline (USE_NODE_AI is 0)
+[settings] demo_mode -> on
+demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=151008 psram=8372360
+D01 IN_USE person=1 score=0.76 (baseline) present=0s absent=0s face=0 ai=none tof_empty=1279mm rx=37 lost=0 dup=0 reboots=0
+
+## 4. while away from the desk: the full loop ran by itself (demo timings)
+[desk] D01 photo requested
+[photo] D01 15730 bytes
+[vision] 15730-byte photo, HTTP 200 in 3517 ms
+[vision] D01 -> items_only
+[desk] D01 IN_USE -> AWAY (items_only)
+[desk] D01 AWAY -> AWAY (warning_sent)
+[discord] webhook HTTP 200
+[desk] D01 photo requested
+[photo] D01 15747 bytes
+[vision] 15747-byte photo, HTTP 200 in 2928 ms
+[vision] D01 -> items_only
+[desk] D01 AWAY -> FREE (timeout_items_left)
+
+## 5. chair empty, pushed in on its floor marks, nobody within 2 m: > log empty (first 10 of 50 rows) then > cal 1
+label,node,t_ms,move0,move1,move2,move3,move4,move5,move6,move7,move8,still0,still1,still2,still3,still4,still5,still6,still7,still8,tof_mm,ai
+empty,1,404471,14,13,12,8,5,4,4,8,6,0,0,12,16,6,6,8,24,31,1392,0
+empty,1,404571,13,13,12,10,5,3,2,7,6,0,0,11,16,6,6,8,24,30,1394,0
+empty,1,404671,13,13,12,12,5,2,3,4,5,0,0,11,16,6,6,9,23,30,1390,0
+empty,1,404771,13,13,11,10,5,3,4,6,7,0,0,11,15,5,6,9,23,30,1395,0
+empty,1,404871,13,13,18,14,7,2,5,4,6,0,0,11,15,5,6,8,23,29,1396,0
+empty,1,404971,14,13,11,9,4,3,5,4,5,0,0,11,15,5,6,8,23,29,1400,0
+empty,1,405071,14,13,11,10,5,3,4,5,7,0,0,11,15,5,6,8,22,29,1394,0
+empty,1,405171,13,14,10,10,4,2,5,5,6,0,0,11,15,5,6,8,22,28,1398,0
+empty,1,405271,13,14,12,9,7,3,7,5,4,0,0,11,15,5,6,8,22,28,1396,0
+empty,1,405371,13,14,12,12,5,4,6,2,6,0,0,11,15,5,6,9,23,29,1400,0
+# ... ToF 1388-1408 mm over all 50 rows
+[cal] D01 empty chair = 1396 mm (saved)
+D01 FREE   person=0 score=0.12 (baseline) present=0s absent=63s face=2 ai=items_only tof_empty=1396mm rx=245 lost=0 dup=0 reboots=0
+
+## 6. seated normally, facing the laptop: > log person (10 rows)
+label,node,t_ms,move0,move1,move2,move3,move4,move5,move6,move7,move8,still0,still1,still2,still3,still4,still5,still6,still7,still8,tof_mm,ai
+person,1,550771,44,89,100,10,10,5,13,6,2,0,0,100,100,88,91,100,48,30,672,100
+person,1,550871,100,100,100,26,11,14,6,4,5,0,0,100,100,88,90,100,46,30,672,100
+person,1,550971,49,100,100,11,6,4,6,2,7,0,0,100,100,88,88,100,45,29,670,100
+person,1,551071,100,100,100,11,8,11,8,7,6,0,0,100,100,89,86,100,43,29,670,100
+person,1,551171,100,100,100,19,5,7,10,7,7,0,0,100,100,91,87,100,43,28,671,100
+person,1,551271,100,100,90,9,10,8,9,6,4,0,0,100,100,93,89,98,43,27,669,100
+person,1,551371,100,100,70,9,9,6,8,7,3,0,0,100,100,95,90,96,43,27,671,100
+person,1,551471,60,100,65,11,7,6,5,6,3,0,0,100,100,96,88,95,42,25,670,100
+person,1,551571,100,100,85,14,5,8,5,8,2,0,0,100,100,97,87,93,42,25,673,100
+person,1,551671,22,83,58,13,6,6,2,7,2,0,0,100,100,96,85,91,41,24,668,100
+
+## 7. sitting still for 1 minute: > state every 10 s
+D01 IN_USE person=1 score=1.00 (baseline) present=0s absent=0s face=0 ai=none tof_empty=1396mm rx=2 lost=0 dup=0 reboots=0
+D01 IN_USE person=1 score=1.00 (baseline) present=10s absent=0s face=0 ai=none tof_empty=1396mm rx=12 lost=0 dup=0 reboots=0
+D01 IN_USE person=1 score=1.00 (baseline) present=20s absent=0s face=0 ai=none tof_empty=1396mm rx=22 lost=0 dup=0 reboots=0
+D01 IN_USE person=1 score=0.98 (baseline) present=30s absent=0s face=0 ai=none tof_empty=1396mm rx=32 lost=0 dup=0 reboots=0
+D01 IN_USE person=1 score=0.78 (baseline) present=40s absent=0s face=0 ai=none tof_empty=1396mm rx=42 lost=0 dup=0 reboots=0
+D01 IN_USE person=1 score=0.78 (baseline) present=50s absent=0s face=0 ai=none tof_empty=1396mm rx=52 lost=0 dup=0 reboots=0
+D01 IN_USE person=0 score=0.66 (baseline) present=0s absent=8s face=0 ai=none tof_empty=1396mm rx=62 lost=0 dup=0 reboots=0
+[desk] D01 photo requested
+[photo] D01 16692 bytes
+[vision] 16692-byte photo, HTTP 200 in 2934 ms
+[vision] D01 -> person
+[desk] D01 IN_USE -> IN_USE (camera_sees_person)
+
+## result
+# ToF: empty 1388-1408 mm (cal 1396), seated 668-673 mm: a 726 mm drop (TOF_DROP_MM is 150). PASS
+# radar: still2/still3 about 12/15 empty, 100/100 seated; still4-6 85-100 seated. PASS
+# still0 and still1 are 0 in every row, empty and seated: the LD2410 reports no still energy for gates 0-1
+# sit still 1 min: the baseline dropped to person=0 after about 50 s (it reads only gates 0-1, see problems.md P3);
+#   the camera check answered "person" and kept the desk IN_USE. Tower aim PASS; baseline FAIL (P3)
+# empty reading 1.40 m > 1 m: the laser probably passes over the chair back to the wall; detection still works

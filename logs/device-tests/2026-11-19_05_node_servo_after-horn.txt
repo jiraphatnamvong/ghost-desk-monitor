@@ -1,0 +1,17 @@
+# device test 05, 2026-11-19 21:07, node on COM7, setup B (adapter + USB, wire 11 out), firmware a969137
+# read from the moment the port reopened after upload: the boot header can be missing
+-> face 0 IN USE (500 us). It should turn, then go quiet.
+-> face 1 AWAY (1389 us). It should turn, then go quiet.
+-> face 2 FREE (2278 us). It should turn, then go quiet.
+-> face 0 IN USE (500 us). It should turn, then go quiet.
+move 1/10
+move 2/10
+move 3/10
+move 4/10
+move 5/10
+move 6/10
+move 7/10
+move 8/10
+move 9/10
+move 10/10
+sweep done, no restart: PASS

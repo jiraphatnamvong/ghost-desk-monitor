@@ -1,0 +1,62 @@
+# node presence AI live test, 2026-12-05 evening, node D01 on COM7 (USB only, adapter out), gateway not on the laptop
+# model: trained by ml/train.py on 2026-12-05 from rounds 1+2 (14 recordings, person A, one day); report in ml/report.md
+#        held-out test: model 100.0% (202/0/0/232) vs if-else baseline 56.2% (12/0/190/232)
+# flashed with: python firmware/flash.py node --port COM7 (hash verified)
+# this is a new session the model never saw; the node's own "status" read every 5 s for 60 s per test
+
+## boot after flashing
+[boot] Ghost-Desk node 1, reset reason 11
+[wifi] joining <hotspot>... ok
+[wifi] ip=172.20.10.13 channel=6
+[boot] camera=ok tof=ok radar=ok
+[comm] seq=14 sent=14 lost=0 retries=0 out_edges=0 wifi=up ch=6
+[status] presence AI: 100% sure someone is seated
+
+## test 1: seated, sitting still and reading (the case the baseline drops after ~50 s, problems P3)
+  0s  100% sure someone is seated
+  5s  100% sure someone is seated
+ 10s  100% sure someone is seated
+ 15s  100% sure someone is seated
+ 20s  100% sure someone is seated
+ 25s  100% sure someone is seated
+ 30s  100% sure someone is seated
+ 35s  100% sure someone is seated
+ 40s  100% sure someone is seated
+ 45s  100% sure someone is seated
+ 50s  100% sure someone is seated
+ 55s  100% sure someone is seated
+ 60s  100% sure someone is seated
+
+## test 2: chair empty on its marks, person away (20 s to leave, then 60 s)
+  0s  0% sure someone is seated
+  5s  0% sure someone is seated
+ 10s  0% sure someone is seated
+ 15s  0% sure someone is seated
+ 20s  0% sure someone is seated
+ 25s  0% sure someone is seated
+ 30s  0% sure someone is seated
+ 35s  0% sure someone is seated
+ 40s  0% sure someone is seated
+ 45s  0% sure someone is seated
+ 50s  0% sure someone is seated
+ 55s  0% sure someone is seated
+ 60s  0% sure someone is seated
+
+## test 3: chair empty, person walking back and forth close behind it (20 s to start, then 60 s)
+  0s  0% sure someone is seated
+  5s  0% sure someone is seated
+ 10s  0% sure someone is seated
+ 15s  0% sure someone is seated
+ 20s  0% sure someone is seated
+ 25s  0% sure someone is seated
+ 30s  0% sure someone is seated
+ 35s  0% sure someone is seated
+ 40s  0% sure someone is seated
+ 45s  0% sure someone is seated
+ 50s  0% sure someone is seated
+ 55s  0% sure someone is seated
+ 60s  0% sure someone is seated
+
+## result
+# PASS 39/39 checks: seated still 100% throughout, empty 0%, walking past 0%
+# limits: one person (A), one day, one desk; round 3 on 6 Dec adds a second day (and a second person if possible)

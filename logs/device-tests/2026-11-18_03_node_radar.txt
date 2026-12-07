@@ -1,0 +1,131 @@
+# Device test 03/09: LD2410 radar (node) — raw Serial Monitor capture
+# Date: 2026-11-18 · Board: FireBeetle 2 ESP32-S3, COM7, MAC 58:E6:C5:6A:5D:1C · 115200 baud
+# Captured by script; "d" sent at ~22 s to turn on the per-slot energy table.
+
+==================================================
+ Device test 03/09: LD2410 radar (node)
+==================================================
+Wires: 1 TX->SCK/17  2 RX->D6/18  3 OUT->MI/16  4 VCC->+ rail  5 GND->- rail  12 board GND->- rail
+Power: TEMP jumper in (FireBeetle VCC -> + rail), adapter UNPLUGGED
+
+[1/4] radar answers                PASS  UART 256000 on SCK/17 and D6/18
+[2/4] reads firmware version       PASS  2.44.25070917
+[3/4] engineering mode on          PASS  energy per distance gate
+[4/4] data keeps coming            PASS  20 frames in 2 s (expect ~20)
+RESULT: PASS
+
+[   2 s] YES - someone is here:  STILL about 0.7 m away   (OUT pin agrees)
+[   3 s] YES - someone is here:  STILL about 0.7 m away   (OUT pin agrees)
+[   4 s] YES - someone is here:  STILL about 3.0 m away   (OUT pin agrees)
+[   5 s] YES - someone is here:  STILL about 3.0 m away   (OUT pin agrees)
+[   6 s] YES - someone is here:  MOVING about 3.0 m away  STILL about 2.4 m away   (OUT pin agrees)
+[   7 s] YES - someone is here:  STILL about 1.4 m away   (OUT pin agrees)
+[   8 s] YES - someone is here:  MOVING about 1.1 m away  STILL about 1.4 m away   (OUT pin agrees)
+[   9 s] YES - someone is here:  MOVING about 1.6 m away  STILL about 1.4 m away   (OUT pin agrees)
+[  10 s] YES - someone is here:  MOVING about 0.8 m away
+
+[  20 s] YES - someone is here:   (OUT pin agrees)
+[  21 s] YES - someone is here:  STILL about 1.2 m away   (OUT pin agrees)
+[  22 s] YES - someone is here:  STILL about 1.2 m away   (OUT pin agrees)
+[  23 s] YES - someone is here:  STILL about 1.2 m away   (OUT pin agrees)
+[  24 s] YES - someone is here:  STILL about 1.2 m away   (OUT pin agrees)
+[  25 s] YES - someone is here:  STILL about 1.2 m away   (OUT pin agrees)
+[  26 s] YES - someone is here:  STILL about 1.4 m away   (OUT pin agrees)
+[  27 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  28 s] YES - someone is here:  MOVING about 0.9 m away  STILL about 0.5 m away   (OUT pin agrees)
+[  29 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  30 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  31 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  32 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  33 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  34 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  35 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  36 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  37 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  38 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  39 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  40 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  41 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+[  42 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+(details ON)
+[  43 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+  TRIGGER LEVELS (a slot counts as 'someone' above these)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6
+  move    50  50  40  30  20  15  15  15  15
+  still    0   0  40  40  30  30  20  20  20
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    11  10  10  10   2   4   3   2   7
+  still    0   0 100  85  75  42  30  14  11
+[  44 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    15  12   6   2   7   7   4   5   9
+  still    0   0 100  47  45  25  15  13   7
+[  45 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    15  12  21   2   4   3   8   4   8
+  still    0   0 100  48  39  24  15  13   6
+[  46 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    20  22   8   8   4   6   6   4   6
+  still    0   0 100  67  49  19  19  13   7
+[  47 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    14  15  15   2   4   2   8   7   8
+  still    0   0 100  69  48  23  25  12   8
+[  48 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    16  21  13   7   4   6   8   5   3
+  still    0   0 100  89  53  22  33  12   9
+[  49 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    19  10  32   3   6   8   6   6   5
+  still    0   0 100  90  56  22  32  13  10
+[  50 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move     9  12  12  11   4   5   7   8   5
+  still    0   0 100  79  47  26  34  14   9
+[  51 s] YES - someone is here:  STILL about 1.5 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    17  13  11   7   2   5   6   3   4
+  still    0   0 100  94  58  23  34  14  10
+[  52 s] YES - someone is here:  MOVING about 1.5 m away  STILL about 0.6 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    30  25  49  21  49  29   4   4   6
+  still    0   0 100 100 100  59  53  23  18
+[  53 s] YES - someone is here:  MOVING about 1.2 m away  STILL about 0.8 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    14  93 100  48  10  10  16   3   2
+  still    0   0 100 100 100  80  68  27  22
+[  54 s] YES - someone is here:  STILL about 0.8 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move     9  34  25  13  12   4   2   7   6
+  still    0   0 100 100 100  91  71  31  25
+[  55 s] YES - someone is here:  STILL about 0.8 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    14  14  20  10   4   2   4   6   5
+  still    0   0 100 100 100  98  67  34  28
+[  56 s] YES - someone is here:  STILL about 2.8 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    25  26  19  15  16   7   6   6   4
+  still    0   0 100 100 100  74  44  28  20
+[  57 s] YES - someone is here:  MOVING about 3.1 m away  STILL about 3.0 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    12  17  37  13  22  18   8   8   6
+  still    0   0 100 100 100  74  28  26  17
+[  58 s] YES - someone is here:  STILL about 1.2 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    15   9  11   7   4   2   8   5   6
+  still    0   0 100 100 100  72  31  27  15
+[  59 s] YES - someone is here:  STILL about 0.8 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    15  19  12  15  16  11  10   4   5
+  still    0   0 100 100 100  73  44  29  11
+[  60 s] YES - someone is here:  STILL about 0.8 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    23  14  24   7   8   2   3   9   4
+  still    0   0 100 100 100  74  47  27  10
+[  61 s] YES - someone is here:  MOVING about 1.4 m away  STILL about 1.3 m away   (OUT pin agrees)
+  slot (m)  0  .75 1.5 2.3  3  3.8 4.5 5.3  6     OUT pin changed 0 x
+  move    19  35  53  14  18   3   4   3   3
+  still    0   0 100 100 100  66  54  25   8
+

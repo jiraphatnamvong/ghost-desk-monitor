@@ -1,0 +1,13 @@
+# node firmware boot and status, 2026-11-19 21:08, COM7, setup B, firmware a969137, horn fitted, gateway off
+[wifi] joining <hotspot>... ok
+[wifi] ip=172.20.10.13 channel=6
+[wifi] node MAC 58:E6:C5:6A:5D:1C
+[boot] camera=ok tof=ok radar=ok
+[boot] sign pulses 500 / 1389 / 2278 us. Type help for commands.
+[ota] ready: Arduino IDE -> Tools -> Port -> ghost-desk-d01 (network port)
+[comm] seq=6 sent=6 lost=0 retries=0 out_edges=0 wifi=up ch=6
+[comm] seq=16 sent=16 lost=0 retries=0 out_edges=0 wifi=up ch=6
+[status] node 1 · camera=ok tof=ok radar=ok (engineering mode) · wifi up ch 6 · gateway not yet · face 2
+[status] presence AI: 0% sure someone is seated
+[sign] IN USE 500 us · AWAY 1389 us · FREE 2278 us
+[comm] seq=26 sent=26 lost=0 retries=0 out_edges=0 wifi=up ch=6

@@ -1,0 +1,4 @@
+# Board and Tools settings for this sketch (FireBeetle 2 ESP32-S3, the desk node). Read by arduino-cli and firmware/flash.py.
+# Arduino IDE 2 does not read this file: set the same values in its Tools menu once per sketch (README, Setup).
+# The port is left out on purpose: it differs per laptop.
+default_fqbn: esp32:esp32:dfrobot_firebeetle2_esp32s3:FlashSize=16M,PSRAM=opi,CDCOnBoot=cdc,PartitionScheme=fatflash

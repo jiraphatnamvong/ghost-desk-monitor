@@ -1,0 +1,17 @@
+# device test 08, 2026-11-19 22:50, gateway on COM8, USB only, after the gateway rewiring, firmware 14e2c0c
+# board reset through COM9 after upload; the port reopened late, so the ===== header was missed (all 4 checks are here)
+[1/4] I2C: something answers       PASS  found: 0x23 0x62
+[2/4] SCD41 at 0x62                PASS  found: 0x23 0x62 (SCD41 = 0x62; 0x23 is the light sensor, fine)
+[3/4] talks back cleanly (CRC)     PASS  serial 1A0B79073B90
+      waiting for the first measurement (up to 10 s)...
+[4/4] first measurement            PASS  CO2 1192 ppm  26.8 C  54 %RH
+RESULT: PASS
+
+LIVE: a new line every 5 s (the sensor's own pace).
+      Breathe on it gently for 3-5 s: CO2 rises within ~10 s, then falls over 1-2 minutes.
+      Fresh air 400-600 ppm, a room with people 600-1000.
+
+CO2 1212 ppm   26.7 C   54 %RH
+CO2 1205 ppm   26.7 C   54 %RH
+CO2 1211 ppm   26.6 C   55 %RH
+CO2 1218 ppm   26.5 C   55 %RH

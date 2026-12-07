@@ -1,0 +1,29 @@
+# device test 04, 2026-11-19 21:07, node on COM7, setup B (adapter + USB, wire 11 out), firmware a969137
+# read from the moment the port reopened after upload: the boot header can be missing
+[4/4] first good reading           PASS  1706 mm, range valid
+RESULT: PASS
+
+LIVE: point it at the ceiling (should be about the ceiling height), then move your hand toward it.
+      Stuck under ~80 mm with nothing in front = film on the lens or a wire over it.
+
+distance     0 mm  waiting               (min 0  max 0)
+distance  1705 mm  ok                    (min 1704  max 1707)
+distance  1705 mm  ok                    (min 1702  max 1707)
+distance  1704 mm  ok                    (min 1701  max 1707)
+distance  1706 mm  ok                    (min 1701  max 1707)
+distance  1704 mm  ok                    (min 1701  max 1708)
+distance  1705 mm  ok                    (min 1701  max 1708)
+distance  1704 mm  ok                    (min 1701  max 1709)
+distance  1704 mm  ok                    (min 1701  max 1709)
+distance  1703 mm  ok                    (min 1701  max 1709)
+distance  1703 mm  ok                    (min 1701  max 1709)
+distance  1706 mm  ok                    (min 1701  max 1709)
+distance  1704 mm  ok                    (min 1701  max 1709)
+distance  1705 mm  ok                    (min 1701  max 1709)
+distance  1704 mm  ok                    (min 1701  max 1709)
+distance  1705 mm  ok                    (min 1701  max 1709)
+distance  1706 mm  ok                    (min 1701  max 1709)
+distance  1705 mm  ok                    (min 1701  max 1709)
+distance  1703 mm  ok                    (min 1701  max 1709)
+distance  1704 mm  ok                    (min 1701  max 1710)
+distance  1706 mm  ok                    (min 1701  max 1710)

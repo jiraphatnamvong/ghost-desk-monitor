@@ -1,0 +1,37 @@
+# D02 first flash · node firmware as NODE_ID 2
+# Date: 2026-12-06 · Board: FireBeetle 2 ESP32-S3 (second board), COM10, MAC 58:E6:C5:6A:5D:A4 · 115200 baud
+# Power: USB only (wire 11 out). Gateway not running, hotspot state unknown.
+
+## Before flashing (esptool flash-id)
+Chip: ESP32-S3 (QFN56) rev v0.2 · Wi-Fi, BT 5 (LE), dual core 240 MHz · embedded PSRAM 8 MB
+Flash: 16 MB quad, 3.3 V · USB mode USB-Serial/JTAG
+Serial output with the factory firmware: nothing in 11 s (normal)
+
+## Flash
+firmware/node/config.h NODE_ID 1 -> 2, python firmware/flash.py node --port COM10
+Wrote 1169168 bytes (768195 compressed) at 0x40000, hash verified.
+NODE_ID put back to 1 straight after (repo unchanged).
+
+## Boot log (after one reset, first lines cut off)
+... FAILED (ESP-NOW stays on channel 1 until it joins)
+[wifi] node MAC 58:E6:C5:6A:5D:A4
+[boot] camera=FAIL tof=ok radar=ok
+[boot] sign pulses 500 / 1389 / 2278 us. Type help for commands.
+[ota] ready: Arduino IDE -> Tools -> Port -> ghost-desk-d02 (network port)
+[comm] seq=0 sent=0 lost=0 retries=0 out_edges=0 wifi=DOWN ch=5
+[comm] seq=10 sent=10 lost=0 retries=0 out_edges=0 wifi=DOWN ch=8
+[comm] seq=20 sent=20 lost=0 retries=0 out_edges=0 wifi=DOWN ch=11
+[status] node 2 · camera=FAIL tof=ok radar=ok (engineering mode) · wifi DOWN ch 3 · gateway not yet · face 2
+
+## Option A faces (same as D01, saved in D02's own memory)
+set 1 2278 / set 2 1389 -> IN USE 500 us · AWAY 2278 us · FREE 1389 us
+
+## Result
+Board, radar and ToF: PASS. Camera: FAIL (ribbon not seated or not fitted yet).
+Wi-Fi: DOWN (hotspot off or on 5 GHz at the time). Link to the gateway not tested yet.
+
+## Re-check after reseating the camera ribbon, hotspot on 2.4 GHz
+[comm] seq=14 sent=14 lost=0 retries=0 out_edges=0 wifi=up ch=6
+[comm] seq=34 sent=34 lost=0 retries=0 out_edges=0 wifi=up ch=6
+[status] node 2 · camera=ok tof=ok radar=ok (engineering mode) · wifi up ch 6 · gateway not yet · face 2
+Result: camera PASS, Wi-Fi PASS (ch 6). Gateway was off, so the link is still untested.

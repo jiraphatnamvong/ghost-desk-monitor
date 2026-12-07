@@ -1,0 +1,37 @@
+# device test 03, 2026-11-19 20:32, node on COM7, setup B (adapter + USB, wire 11 out), firmware 4744cc8
+# read from the moment the port reopened after upload: the boot header can be missing
+[1/4] radar answers                PASS  UART 256000 on SCK/17 and D6/18
+[2/4] reads firmware version       PASS  2.44.25070917
+[3/4] engineering mode on          PASS  energy per distance gate
+[4/4] data keeps coming            PASS  20 frames in 2 s (expect ~20)
+RESULT: PASS
+
+LIVE: every second the radar answers 3 questions:
+        1. Is someone here?   2. Moving or still?   3. How far away?
+      Try: sit still in front of it, wave, then walk out of the room (NO comes ~5 s later).
+      Type d + Enter for the detailed numbers per distance (for debugging).
+
+[   4 s] YES - someone is here:  MOVING about 0.3 m away  STILL about 0.3 m away   (OUT pin agrees)
+[   5 s] YES - someone is here:  MOVING about 0.3 m away  STILL about 0.3 m away   (OUT pin agrees)
+[   6 s] YES - someone is here:  MOVING about 0.3 m away  STILL about 0.3 m away   (OUT pin agrees)
+[   7 s] YES - someone is here:  MOVING about 0.3 m away  STILL about 0.3 m away   (OUT pin agrees)
+[   8 s] YES - someone is here:  MOVING about 0.5 m away  STILL about 0.3 m away   (OUT pin agrees)
+[   9 s] YES - someone is here:  MOVING about 0.6 m away  STILL about 0.5 m away   (OUT pin agrees)
+[  10 s] YES - someone is here:  MOVING about 0.3 m away  STILL about 0.7 m away   (OUT pin agrees)
+[  11 s] YES - someone is here:  MOVING about 0.6 m away  STILL about 0.6 m away   (OUT pin agrees)
+[  12 s] YES - someone is here:  MOVING about 1.6 m away  STILL about 0.9 m away   (OUT pin agrees)
+[  13 s] YES - someone is here:  MOVING about 1.6 m away  STILL about 1.4 m away   (OUT pin agrees)
+[  14 s] YES - someone is here:  MOVING about 1.5 m away  STILL about 1.5 m away   (OUT pin agrees)
+[  15 s] YES - someone is here:  MOVING about 0.7 m away  STILL about 0.9 m away   (OUT pin agrees)
+[  16 s] YES - someone is here:  STILL about 1.6 m away   (OUT pin agrees)
+[  17 s] YES - someone is here:  MOVING about 1.6 m away  STILL about 1.6 m away   (OUT pin agrees)
+[  18 s] YES - someone is here:  MOVING about 1.4 m away  STILL about 1.5 m away   (OUT pin agrees)
+[  19 s] YES - someone is here:  MOVING about 0.8 m away  STILL about 0.6 m away   (OUT pin agrees)
+[  20 s] YES - someone is here:  MOVING about 0.3 m away  STILL about 0.3 m away   (OUT pin agrees)
+[  21 s] YES - someone is here:  MOVING about 0.5 m away  STILL about 0.3 m away   (OUT pin agrees)
+[  22 s] YES - someone is here:  MOVING about 0.3 m away  STILL about 0.8 m away   (OUT pin agrees)
+[  23 s] YES - someone is here:  MOVING about 1.1 m away  STILL about 1.6 m away   (OUT pin agrees)
+[  24 s] YES - someone is here:  MOVING about 1.5 m away  STILL about 1.6 m away   (OUT pin agrees)
+[  25 s] YES - someone is here:  MOVING about 1.5 m away  STILL about 1.6 m away   (OUT pin agrees)
+[  26 s] YES - someone is here:  MOVING about 1.6 m away  STILL about 1.6 m away   (OUT pin agrees)
+[  27 s] YES - someone is here:  MOVING about 1.5 m away  STILL about 1.6 m away   (OUT pin agrees)
