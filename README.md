@@ -36,7 +36,7 @@ Wiring maps: [node](docs/wiring/png/node-map.png) · [gateway](docs/wiring/png/g
 
 | Folder | What's inside |
 |---|---|
-| [`firmware/node`](firmware/node) | Desk node: 5 FreeRTOS tasks (comm, radar, tof, sign, camera), the radar OUT-pin interrupt, ESP-NOW with ACK and 3 retries, the presence network (`presence_ai.h`, `presence_model.h`) |
+| [`firmware/node`](firmware/node) | Desk node: 6 FreeRTOS tasks (comm, radar, out, tof, sign, camera), the radar OUT-pin interrupt, ESP-NOW with ACK and 3 retries, the presence network (`presence_ai.h`, `presence_model.h`) |
 | [`firmware/gateway`](firmware/gateway) | Gateway: desk state machine (`desk.cpp`), room sensors (`room.cpp`), cloud uplink with a 300-row offline buffer, HTTPS with certificate check, Claude photo check and Discord (`cloud.cpp`) |
 | [`firmware/device-tests`](firmware/device-tests) | One PASS/FAIL test sketch per device |
 | [`firmware/node/protocol.h`](firmware/node/protocol.h) | The radio message format (same file in `firmware/gateway/`; `firmware/check-protocol.sh` checks they match) |
@@ -44,7 +44,7 @@ Wiring maps: [node](docs/wiring/png/node-map.png) · [gateway](docs/wiring/png/g
 | [`dashboard`](dashboard) | The live web page: room map, a page per desk for the QR codes, staff view |
 | [`ml`](ml) | The presence AI: record labelled data (`record.py`), train and compare with the if-else baseline (`train.py`), results (`report.md`), the recordings (`data/`) |
 | [`tools`](tools) | `record_run.py` logs a whole-system run; `run_metrics.py` computes uptime, packet delivery and latency from it |
-| [`logs`](logs) | Device-test results and the 24-hour run |
+| [`logs`](logs) | Device-test results and the 8-hour run |
 
 ## Build and run
 
