@@ -143,6 +143,9 @@ static void handleCommand(String line) {
 
 void setup() {
   Serial.begin(115200);
+  // Serial is the S3's own USB port. Plugged into a laptop with no program reading it, every print waited for a
+  // reader (6 Dec: a 20-min stall, 1151 batches lost). With 0, prints nobody reads are dropped instead.
+  Serial.setTxTimeoutMs(0);
   delay(1500);
   Serial.printf("\n[boot] Ghost-Desk gateway, reset reason %d, PSRAM %u bytes\n", esp_reset_reason(), ESP.getPsramSize());
 
