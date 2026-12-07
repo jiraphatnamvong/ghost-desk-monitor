@@ -1,0 +1,292 @@
+# block-a started 2026-12-07T11:10:47, 45.0 min, demo=on
+11:10:48.065 demo=off pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150792 psram=8371276
+11:10:48.065 D01 FREE   person=1 score=0.94 (node AI) present=5s absent=0s face=2 ai=empty tof_empty=1396mm rx=2521 lost=0 dup=0 reboots=1
+11:10:48.065 D02 AWAY   OFFLINE person=0 score=0.00 (node AI) present=0s absent=1122s face=0 ai=none tof_empty=700mm rx=1175 lost=0 dup=0 reboots=1
+11:10:56.504 [settings] demo_mode -> on
+11:11:06.069 [desk] D01 FREE -> IN_USE (seated)
+11:11:13.084 [room] {"co2_ppm":973,"temp_c":21.0,"rh":79.3,"lux":74,"sound_level":171,"sound_peak":608}
+11:11:15.409 > state
+11:11:16.845 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150792 psram=8371276
+11:11:16.846 D01 IN_USE person=1 score=0.99 (node AI) present=14s absent=0s face=0 ai=empty tof_empty=1396mm rx=2556 lost=0 dup=0 reboots=1
+11:11:16.847 D02 AWAY   OFFLINE person=0 score=0.00 (node AI) present=0s absent=1150s face=0 ai=none tof_empty=700mm rx=1175 lost=0 dup=0 reboots=1
+11:12:13.341 [room] {"co2_ppm":1012,"temp_c":21.1,"rh":83.1,"lux":71,"sound_level":185,"sound_peak":896}
+11:12:22.249 [room] SCD41 single shot gave no reading
+11:12:50.116 [desk] D01 photo requested
+11:12:50.320 [photo] D01 13087 bytes
+11:12:53.545 [vision] 13087-byte photo, HTTP 200 in 2791 ms
+11:12:53.545 [vision] D01 -> items_only
+11:12:53.545 [desk] D01 IN_USE -> AWAY (items_only)
+11:13:00.341 [desk] D01 AWAY -> AWAY (warning_sent)
+11:13:02.275 [discord] webhook HTTP 200
+11:13:03.829 [desk] D01 photo requested
+11:13:03.830 [photo] D01 13459 bytes
+11:13:06.471 [vision] 13459-byte photo, HTTP 200 in 2987 ms
+11:13:06.471 [vision] D01 -> person
+11:13:06.471 [desk] D01 AWAY -> IN_USE (camera_sees_person)
+11:13:14.516 [room] {"co2_ppm":1012,"temp_c":21.1,"rh":83.1,"lux":72,"sound_level":226,"sound_peak":1042}
+11:14:13.532 [room] {"co2_ppm":1062,"temp_c":21.3,"rh":85.4,"lux":72,"sound_level":179,"sound_peak":717}
+11:14:21.803 [room] SCD41 single shot gave no reading
+11:14:34.704 [desk] D01 photo requested
+11:14:34.704 [photo] D01 13259 bytes
+11:14:37.033 [vision] 13259-byte photo, HTTP 200 in 2895 ms
+11:14:37.033 [vision] D01 -> person
+11:14:37.033 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:14:47.299 [desk] D01 photo requested
+11:14:49.498 [photo] D01 59219 bytes
+11:14:53.767 [vision] 59219-byte photo, HTTP 200 in 3760 ms
+11:14:53.767 [vision] D01 -> empty
+11:14:53.767 [desk] D01 IN_USE -> FREE (empty)
+11:15:13.612 [room] {"co2_ppm":1062,"temp_c":21.3,"rh":85.4,"lux":72,"sound_level":210,"sound_peak":682}
+11:16:13.736 [room] {"co2_ppm":1084,"temp_c":21.1,"rh":82.6,"lux":74,"sound_level":212,"sound_peak":1381}
+11:16:22.385 [room] SCD41 single shot gave no reading
+11:16:38.132 [desk] D01 FREE -> IN_USE (seated)
+11:17:11.089 [desk] D01 photo requested
+11:17:12.178 [photo] D01 13021 bytes
+11:17:14.400 [room] {"co2_ppm":1084,"temp_c":21.1,"rh":82.6,"lux":79,"sound_level":178,"sound_peak":918}
+11:17:15.218 [vision] 13021-byte photo, HTTP 200 in 3920 ms
+11:17:15.218 [vision] D01 -> empty
+11:17:15.218 [desk] D01 IN_USE -> FREE (empty)
+11:17:32.137 > state
+11:17:33.633 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150792 psram=8371788
+11:17:33.634 D01 FREE   person=0 score=0.21 (node AI) present=0s absent=31s face=2 ai=empty tof_empty=1396mm rx=2956 lost=0 dup=0 reboots=1
+11:17:33.634 D02 AWAY   OFFLINE person=0 score=0.00 (node AI) present=0s absent=1527s face=0 ai=none tof_empty=700mm rx=1175 lost=0 dup=0 reboots=1
+11:18:05.150 [desk] D01 FREE -> IN_USE (seated)
+11:18:13.893 [room] {"co2_ppm":1054,"temp_c":21.0,"rh":78.6,"lux":79,"sound_level":255,"sound_peak":963}
+11:18:23.064 [room] SCD41 single shot gave no reading
+11:19:14.035 [room] {"co2_ppm":1054,"temp_c":21.0,"rh":78.6,"lux":77,"sound_level":209,"sound_peak":706}
+11:20:14.653 [room] {"co2_ppm":1039,"temp_c":20.8,"rh":75.4,"lux":75,"sound_level":159,"sound_peak":568}
+11:20:23.397 [room] SCD41 single shot gave no reading
+11:21:14.291 [room] {"co2_ppm":1039,"temp_c":20.8,"rh":75.4,"lux":74,"sound_level":226,"sound_peak":1022}
+11:22:15.248 [room] {"co2_ppm":1135,"temp_c":21.1,"rh":78.2,"lux":74,"sound_level":115,"sound_peak":623}
+11:22:23.873 [room] SCD41 single shot gave no reading
+11:23:15.351 [room] {"co2_ppm":1135,"temp_c":21.1,"rh":78.2,"lux":74,"sound_level":176,"sound_peak":726}
+11:24:14.937 [room] {"co2_ppm":1005,"temp_c":21.3,"rh":81.4,"lux":72,"sound_level":147,"sound_peak":564}
+11:24:23.720 [room] SCD41 single shot gave no reading
+11:25:14.866 [room] {"co2_ppm":1005,"temp_c":21.3,"rh":81.4,"lux":72,"sound_level":207,"sound_peak":686}
+11:25:23.668 [room] SCD41 single shot gave no reading
+11:26:14.876 [room] {"co2_ppm":1005,"temp_c":21.3,"rh":81.4,"lux":73,"sound_level":192,"sound_peak":735}
+11:26:23.521 [room] SCD41 single shot gave no reading
+11:27:15.389 [room] {"co2_ppm":1005,"temp_c":21.3,"rh":81.4,"lux":72,"sound_level":206,"sound_peak":670}
+11:28:15.238 [room] {"co2_ppm":1035,"temp_c":21.2,"rh":77.0,"lux":74,"sound_level":235,"sound_peak":1068}
+11:28:24.224 [room] SCD41 single shot gave no reading
+11:29:15.783 [room] {"co2_ppm":1035,"temp_c":21.2,"rh":77.0,"lux":74,"sound_level":227,"sound_peak":935}
+11:29:30.854 [desk] D01 photo requested
+11:29:30.854 [photo] D01 16340 bytes
+11:29:33.968 [vision] 16340-byte photo, HTTP 200 in 3381 ms
+11:29:33.968 [vision] D01 -> person
+11:30:15.524 [room] {"co2_ppm":1018,"temp_c":21.0,"rh":73.4,"lux":77,"sound_level":238,"sound_peak":802}
+11:30:23.892 [room] SCD41 single shot gave no reading
+11:31:15.328 [room] {"co2_ppm":1018,"temp_c":21.0,"rh":73.4,"lux":77,"sound_level":227,"sound_peak":705}
+11:31:20.380 [desk] D01 photo requested
+11:31:20.584 [photo] D01 16612 bytes
+11:31:23.821 [vision] 16612-byte photo, HTTP 200 in 3335 ms
+11:31:23.821 [vision] D01 -> person
+11:32:16.736 [room] {"co2_ppm":1030,"temp_c":21.1,"rh":74.8,"lux":77,"sound_level":207,"sound_peak":933}
+11:32:25.029 [room] SCD41 single shot gave no reading
+11:33:16.094 [room] {"co2_ppm":1030,"temp_c":21.1,"rh":74.8,"lux":78,"sound_level":160,"sound_peak":968}
+11:33:59.584 [desk] D01 photo requested
+11:33:59.584 [photo] D01 16556 bytes
+11:34:02.822 [vision] 16556-byte photo, HTTP 200 in 2755 ms
+11:34:02.822 [vision] D01 -> person
+11:34:16.089 [room] {"co2_ppm":1109,"temp_c":21.3,"rh":78.9,"lux":77,"sound_level":205,"sound_peak":1146}
+11:34:24.714 [room] SCD41 single shot gave no reading
+11:35:17.172 [room] {"co2_ppm":1109,"temp_c":21.3,"rh":78.9,"lux":78,"sound_level":222,"sound_peak":900}
+11:36:16.639 [room] {"co2_ppm":1074,"temp_c":21.3,"rh":81.1,"lux":78,"sound_level":144,"sound_peak":587}
+11:36:25.347 [room] SCD41 single shot gave no reading
+11:37:15.245 [desk] D01 photo requested
+11:37:15.245 [photo] D01 14861 bytes
+11:37:17.160 [room] {"co2_ppm":1074,"temp_c":21.3,"rh":81.1,"lux":78,"sound_level":260,"sound_peak":1297}
+11:37:18.172 [vision] 14861-byte photo, HTTP 200 in 3088 ms
+11:37:18.172 [vision] D01 -> person
+11:38:16.917 [room] {"co2_ppm":1124,"temp_c":21.2,"rh":78.1,"lux":78,"sound_level":207,"sound_peak":796}
+11:38:25.892 [room] SCD41 single shot gave no reading
+11:39:19.724 [room] {"co2_ppm":1124,"temp_c":21.2,"rh":78.1,"lux":75,"sound_level":180,"sound_peak":3263}
+11:39:19.724 [desk] D01 photo requested
+11:39:19.724 [photo] D01 11574 bytes
+11:39:20.907 [vision] 11574-byte photo, HTTP 200 in 3056 ms
+11:39:20.907 [vision] D01 -> person
+11:39:20.907 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:39:33.793 [desk] D01 photo requested
+11:39:33.997 [photo] D01 12788 bytes
+11:39:37.731 [vision] 12788-byte photo, HTTP 200 in 3037 ms
+11:39:37.731 [vision] D01 -> person
+11:39:37.731 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:39:52.553 [desk] D01 photo requested
+11:39:55.402 [photo] D01 14218 bytes
+11:39:58.902 [vision] 14218-byte photo, HTTP 200 in 3530 ms
+11:39:58.902 [vision] D01 -> person
+11:39:58.902 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:40:09.535 [desk] D01 photo requested
+11:40:09.536 [photo] D01 14173 bytes
+11:40:12.314 [vision] 14173-byte photo, HTTP 200 in 2794 ms
+11:40:12.314 [vision] D01 -> person
+11:40:12.518 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:40:17.894 [room] {"co2_ppm":1089,"temp_c":21.1,"rh":74.1,"lux":77,"sound_level":173,"sound_peak":1038}
+11:40:22.562 [desk] D01 photo requested
+11:40:23.177 [photo] D01 13624 bytes
+11:40:26.481 [room] SCD41 single shot gave no reading
+11:40:26.481 [vision] 13624-byte photo, HTTP 200 in 2946 ms
+11:40:26.481 [vision] D01 -> empty
+11:40:26.481 [desk] D01 IN_USE -> FREE (empty)
+11:40:58.611 [desk] D01 FREE -> IN_USE (seated)
+11:41:11.831 [desk] D01 photo requested
+11:41:11.832 [photo] D01 10293 bytes
+11:41:15.265 [vision] 10293-byte photo, HTTP 200 in 2908 ms
+11:41:15.265 [vision] D01 -> person
+11:41:15.265 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:41:17.308 [room] {"co2_ppm":1089,"temp_c":21.1,"rh":74.1,"lux":76,"sound_level":196,"sound_peak":2256}
+11:41:25.809 [desk] D01 photo requested
+11:41:25.809 [photo] D01 13555 bytes
+11:41:27.955 [vision] 13555-byte photo, HTTP 200 in 2815 ms
+11:41:27.956 [vision] D01 -> person
+11:41:27.956 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:41:38.438 [desk] D01 photo requested
+11:41:38.438 [photo] D01 13682 bytes
+11:41:49.050 [vision] 13682-byte photo, HTTP 200 in 10204 ms
+11:41:49.051 [vision] D01 -> empty
+11:41:49.051 [desk] D01 IN_USE -> FREE (empty)
+11:42:06.251 [desk] D01 FREE -> IN_USE (seated)
+11:42:17.312 [room] {"co2_ppm":1139,"temp_c":21.0,"rh":72.0,"lux":77,"sound_level":196,"sound_peak":725}
+11:42:26.060 [room] SCD41 single shot gave no reading
+11:42:27.792 [desk] D01 photo requested
+11:42:27.792 [photo] D01 11097 bytes
+11:42:30.658 [vision] 11097-byte photo, HTTP 200 in 3233 ms
+11:42:30.659 [vision] D01 -> person
+11:42:30.659 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:42:53.186 [desk] D01 photo requested
+11:42:53.186 [photo] D01 58936 bytes
+11:42:57.263 [vision] 58936-byte photo, HTTP 200 in 3874 ms
+11:42:57.263 [vision] D01 -> person
+11:42:57.263 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:43:08.006 [desk] D01 photo requested
+11:43:08.412 [photo] D01 13792 bytes
+11:43:12.190 [vision] 13792-byte photo, HTTP 200 in 2702 ms
+11:43:12.190 [vision] D01 -> person
+11:43:12.190 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:43:18.260 [room] {"co2_ppm":1139,"temp_c":21.0,"rh":72.0,"lux":80,"sound_level":150,"sound_peak":618}
+11:43:21.454 [desk] D01 photo requested
+11:43:21.454 [photo] D01 13738 bytes
+11:43:25.105 [vision] 13738-byte photo, HTTP 200 in 2730 ms
+11:43:25.105 [vision] D01 -> person
+11:43:25.105 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:43:35.384 [desk] D01 photo requested
+11:43:35.384 [photo] D01 13704 bytes
+11:43:37.510 [vision] 13704-byte photo, HTTP 200 in 2710 ms
+11:43:37.510 [vision] D01 -> person
+11:43:37.510 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:43:47.970 [desk] D01 photo requested
+11:43:47.970 [photo] D01 13831 bytes
+11:43:50.707 [vision] 13831-byte photo, HTTP 200 in 2748 ms
+11:43:50.707 [vision] D01 -> person
+11:43:50.707 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:44:01.028 [desk] D01 photo requested
+11:44:01.231 [photo] D01 13618 bytes
+11:44:07.193 [vision] 13618-byte photo, HTTP 200 in 5825 ms
+11:44:07.193 [vision] D01 -> items_only
+11:44:07.193 [desk] D01 IN_USE -> AWAY (items_only)
+11:44:11.410 [desk] D01 AWAY -> AWAY (warning_sent)
+11:44:13.437 [discord] webhook HTTP 200
+11:44:17.607 [desk] D01 photo requested
+11:44:17.607 [photo] D01 13701 bytes
+11:44:17.607 [room] {"co2_ppm":1126,"temp_c":21.2,"rh":76.6,"lux":78,"sound_level":156,"sound_peak":740}
+11:44:21.934 [vision] 13701-byte photo, HTTP 200 in 3008 ms
+11:44:21.934 [vision] D01 -> items_only
+11:44:21.934 [desk] D01 AWAY -> FREE (timeout_items_left)
+11:44:26.650 [room] SCD41 single shot gave no reading
+11:45:00.146 [desk] D01 FREE -> IN_USE (seated)
+11:45:18.493 [room] {"co2_ppm":1126,"temp_c":21.2,"rh":76.6,"lux":79,"sound_level":207,"sound_peak":742}
+11:45:35.658 [desk] D01 photo requested
+11:45:35.659 [photo] D01 13458 bytes
+11:45:38.080 [vision] 13458-byte photo, HTTP 200 in 3027 ms
+11:45:38.080 [vision] D01 -> empty
+11:45:38.080 [desk] D01 IN_USE -> FREE (empty)
+11:46:17.897 [room] {"co2_ppm":1118,"temp_c":21.3,"rh":79.8,"lux":77,"sound_level":218,"sound_peak":688}
+11:46:26.415 [room] SCD41 single shot gave no reading
+11:47:18.781 [room] {"co2_ppm":1118,"temp_c":21.3,"rh":79.8,"lux":80,"sound_level":158,"sound_peak":774}
+11:47:23.059 [desk] D01 FREE -> IN_USE (seated)
+11:47:39.460 [desk] D01 photo requested
+11:47:39.868 [photo] D01 13947 bytes
+11:47:43.880 [vision] 13947-byte photo, HTTP 200 in 3160 ms
+11:47:43.880 [vision] D01 -> person
+11:47:43.880 [desk] D01 IN_USE -> IN_USE (camera_sees_person)
+11:47:54.108 [desk] D01 photo requested
+11:47:54.108 [photo] D01 9195 bytes
+11:47:56.911 [vision] 9195-byte photo, HTTP 200 in 2897 ms
+11:47:56.911 [vision] D01 -> person
+11:48:09.118 [desk] D01 photo requested
+11:48:09.523 [photo] D01 43751 bytes
+11:48:13.322 [vision] 43751-byte photo, HTTP 200 in 3537 ms
+11:48:13.322 [vision] D01 -> empty
+11:48:13.322 [desk] D01 IN_USE -> FREE (empty)
+11:48:18.139 [room] {"co2_ppm":1126,"temp_c":21.1,"rh":77.7,"lux":79,"sound_level":171,"sound_peak":764}
+11:48:27.840 [room] SCD41 single shot gave no reading
+11:48:30.998 > state
+11:48:32.422 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150792 psram=8370564
+11:48:32.423 D01 FREE   person=1 score=0.71 (node AI) present=4s absent=0s face=2 ai=empty tof_empty=1396mm rx=4911 lost=0 dup=2 reboots=1
+11:48:32.423 D02 AWAY   OFFLINE person=0 score=0.00 (node AI) present=0s absent=3386s face=0 ai=none tof_empty=700mm rx=1175 lost=0 dup=0 reboots=1
+11:48:41.617 > log probe
+11:48:43.043 probe,1,3095174,4,66,100,54,44,32,13,13,12,0,0,100,100,100,100,100,72,52,0,0
+11:48:43.043 probe,1,3095274,10,100,100,100,76,62,24,12,10,0,0,100,100,100,100,100,74,53,0,0
+11:48:43.043 probe,1,3095374,7,89,100,55,49,33,15,10,9,0,0,100,100,100,100,100,77,54,0,0
+11:48:43.043 probe,1,3095474,30,100,100,100,27,13,20,8,7,0,0,100,100,100,100,100,75,56,0,0
+11:48:43.043 probe,1,3095574,19,57,100,79,9,10,8,7,4,0,0,100,100,100,100,100,77,57,0,0
+11:48:43.043 probe,1,3095674,5,91,100,80,56,38,14,15,10,0,0,100,100,100,100,100,77,57,0,0
+11:48:43.043 probe,1,3095774,13,65,100,100,66,36,13,14,4,0,0,100,100,100,100,100,76,57,0,0
+11:48:43.043 probe,1,3095874,26,100,100,100,26,31,15,4,3,0,0,100,100,100,100,100,74,57,0,0
+11:48:43.043 probe,1,3095974,49,100,100,76,33,24,9,5,7,0,0,100,100,100,100,100,71,56,0,0
+11:48:43.043 probe,1,3096074,38,100,100,51,27,22,13,10,4,0,0,100,100,100,100,100,70,55,0,0
+11:48:43.043 probe,1,3096174,29,72,100,86,58,44,3,3,12,0,0,100,100,100,100,100,68,55,0,1
+11:48:43.043 probe,1,3096274,85,100,100,37,45,20,13,7,7,0,0,100,100,100,100,100,68,56,0,1
+11:48:43.043 probe,1,3096374,40,100,100,49,30,40,11,8,8,0,0,100,100,100,100,100,68,57,0,1
+11:48:43.043 probe,1,3096474,44,98,100,100,50,34,10,10,10,0,0,100,100,100,100,100,69,59,0,1
+11:48:43.043 probe,1,3096574,19,42,100,100,19,18,6,5,7,0,0,100,100,100,100,100,69,61,0,1
+11:48:43.043 probe,1,3096674,21,92,100,81,18,20,9,4,3,0,0,100,100,100,100,100,67,61,0,1
+11:48:43.043 probe,1,3096774,24,62,100,100,28,6,8,11,7,0,0,100,100,100,100,100,68,62,0,1
+11:48:43.043 probe,1,3096874,9,29,100,88,35,18,3,4,3,0,0,100,100,100,100,100,67,63,0,1
+11:48:43.043 probe,1,3096974,16,25,100,100,58,11,9,11,6,0,0,100,100,100,100,100,68,64,0,1
+11:48:43.043 probe,1,3097074,11,30,45,79,56,14,12,4,6,0,0,100,100,100,100,100,67,64,0,1
+11:48:44.805 probe,1,3097174,13,24,42,100,78,16,9,4,5,0,0,100,100,100,100,100,66,63,0,0
+11:48:44.805 probe,1,3097274,8,25,75,100,60,6,4,9,5,0,0,100,100,100,100,100,66,63,0,0
+11:48:44.805 probe,1,3097374,12,14,70,100,72,15,6,6,9,0,0,100,100,100,100,100,67,61,0,0
+11:48:44.805 probe,1,3097474,13,38,100,100,62,12,6,6,8,0,0,100,100,100,100,99,68,59,0,0
+11:48:44.805 probe,1,3097574,30,33,71,99,45,12,11,4,5,0,0,100,100,100,100,98,66,56,0,0
+11:48:44.805 probe,1,3097674,12,21,51,92,46,17,15,11,6,0,0,100,100,100,100,97,65,55,0,0
+11:48:44.805 probe,1,3097774,16,20,49,100,64,15,10,2,4,0,0,100,100,100,100,97,64,52,0,0
+11:48:44.806 probe,1,3097874,5,15,100,100,94,14,11,6,5,0,0,100,100,100,100,97,63,50,0,0
+11:48:44.806 probe,1,3097974,6,13,100,100,100,24,14,9,3,0,0,100,100,100,100,97,64,50,0,0
+11:48:44.806 probe,1,3098074,10,21,47,59,18,6,8,3,4,0,0,100,100,100,100,99,64,49,0,0
+11:48:45.216 probe,1,3098174,8,22,44,46,18,13,14,6,5,0,0,100,100,100,100,97,65,49,0,0
+11:48:45.216 probe,1,3098274,10,16,76,100,66,6,7,6,7,0,0,100,100,100,100,97,65,49,0,0
+11:48:45.216 probe,1,3098374,13,17,71,100,74,21,7,4,6,0,0,100,100,100,100,98,65,48,0,0
+11:48:45.216 probe,1,3098474,13,14,42,71,32,17,6,4,7,0,0,100,100,100,100,94,64,48,0,0
+11:48:45.216 probe,1,3098574,12,17,47,53,44,18,14,4,10,0,0,100,100,100,100,88,61,48,0,0
+11:48:45.216 probe,1,3098674,11,16,91,100,89,4,9,5,6,0,0,100,100,100,100,82,58,46,0,0
+11:48:45.216 probe,1,3098774,8,33,92,100,100,7,7,3,10,0,0,100,100,100,100,77,55,45,0,0
+11:48:45.216 probe,1,3098874,10,18,100,100,100,13,7,5,3,0,0,100,100,100,100,75,54,44,0,0
+11:48:45.216 probe,1,3098974,16,18,100,85,49,10,10,8,4,0,0,100,100,100,100,74,53,44,0,0
+11:48:45.216 probe,1,3099074,15,66,100,73,59,17,6,8,5,0,0,100,100,100,100,73,53,44,0,0
+11:48:46.976 probe,1,3099174,12,29,45,44,28,29,15,10,8,0,0,100,100,100,100,75,52,42,0,1
+11:48:46.977 probe,1,3099274,11,13,90,100,40,26,12,4,4,0,0,100,100,100,100,72,50,41,0,1
+11:48:46.977 probe,1,3099374,10,13,38,59,47,30,6,6,2,0,0,100,100,100,100,69,47,39,0,1
+11:48:46.977 probe,1,3099474,7,25,61,47,44,20,9,3,5,0,0,100,100,100,100,67,45,36,0,1
+11:48:46.977 probe,1,3099574,12,27,100,100,78,16,4,7,6,0,0,100,100,100,100,67,44,35,0,1
+11:48:46.977 probe,1,3099674,12,14,41,73,31,7,6,9,10,0,0,100,100,100,100,66,44,35,0,1
+11:48:46.977 probe,1,3099774,16,28,62,100,60,19,7,8,7,0,0,100,100,100,100,65,43,34,0,1
+11:48:46.977 probe,1,3099874,10,13,100,100,42,20,3,8,7,0,0,100,100,100,100,65,43,33,0,1
+11:48:46.977 probe,1,3099974,5,13,60,100,56,5,11,3,9,0,0,100,100,100,100,65,42,33,0,1
+11:48:46.977 probe,1,3100074,20,13,64,100,68,16,11,4,4,0,0,100,100,100,100,65,41,34,0,1
+11:48:47.181 probe,1,3100174,13,13,43,75,43,15,4,5,4,0,0,100,100,100,100,63,41,34,0,1
+11:48:47.181 probe,1,3100274,5,16,31,35,30,23,11,8,9,0,0,100,100,100,100,64,42,33,0,1
+11:48:47.181 probe,1,3100374,8,13,40,65,17,38,20,4,6,0,0,100,100,100,100,66,41,32,0,1
+11:48:47.181 probe,1,3100474,9,16,52,76,21,15,8,7,9,0,0,100,100,100,100,66,40,31,0,1
+11:48:47.181 probe,1,3100574,9,13,42,53,11,16,8,6,5,0,0,100,100,100,100,65,40,30,0,1
+11:48:47.181 probe,1,3100674,7,14,44,72,15,36,19,6,4,0,0,100,100,100,100,66,41,30,0,1
+11:48:47.181 probe,1,3100774,13,68,68,41,29,13,6,8,11,0,0,100,100,100,100,66,42,29,0,1
+11:48:47.181 probe,1,3100874,6,26,55,47,21,22,10,7,4,0,0,100,100,100,100,67,41,29,0,1
+11:48:47.181 probe,1,3100974,10,51,100,100,52,4,2,4,2,0,0,100,100,100,100,65,40,29,0,1
+11:48:47.181 probe,1,3101074,13,62,58,37,18,20,6,9,11,0,0,100,100,100,100,66,40,30,0,1
+11:48:47.998 > log off
+11:49:14.733 [desk] D01 FREE -> IN_USE (seated)
+11:49:18.988 [room] {"co2_ppm":1126,"temp_c":21.1,"rh":77.7,"lux":78,"sound_level":229,"sound_peak":1270}
+11:50:18.776 [room] {"co2_ppm":1092,"temp_c":20.9,"rh":73.1,"lux":82,"sound_level":141,"sound_peak":675}
+11:50:26.964 [room] SCD41 single shot gave no reading

@@ -1,0 +1,297 @@
+# block-a-node2 started 2026-12-07T11:56:13, 30.0 min, demo=on
+11:56:14.610 commands: 0 | 1 | 2 | p <us> | set <face> <us> | faces | faces reset | soak | status
+11:56:16.312 [comm] seq=4 sent=4 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:56:18.518 cam_hal: FB-OVF
+11:56:19.973 cam_hal: FB-OVF
+11:56:19.973 cam_hal: FB-OVF
+11:56:19.974 cam_hal: FB-OVF
+11:56:20.174 cam_hal: FB-OVF
+11:56:20.174 cam_hal: FB-OVF
+11:56:20.378 cam_hal: FB-OVF
+11:56:20.786 > status
+11:56:22.207 [status] node 1 · camera=ok tof=ok radar=ok (engineering mode) · wifi up ch 6 · gateway not yet · face 2
+11:56:22.208 [status] presence AI: 100% sure someone is seated
+11:56:22.208 cam_hal: FB-OVF
+11:56:22.216 cam_hal: FB-OVF
+11:56:22.217 cam_hal: FB-OVF
+11:56:22.428 cam_hal: FB-OVF
+11:56:22.632 cam_hal: FB-OVF
+11:56:22.836 cam_hal: FB-OVF
+11:56:22.837 cam_hal: FB-OVF
+11:56:24.023 cam_hal: FB-OVF
+11:56:24.023 cam_hal: FB-OVF
+11:56:24.023 cam_hal: FB-OVF
+11:56:24.023 cam_hal: FB-OVF
+11:56:24.023 cam_hal: FB-OVF
+11:56:24.023 cam_hal: FB-OVF
+11:56:24.023 cam_hal: FB-OVF
+11:56:24.023 cam_hal: FB-OVF
+11:56:24.637 cam_hal: FB-OVF
+11:56:24.637 cam_hal: FB-OVF
+11:56:26.408 [comm] seq=14 sent=14 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:56:30.379 cam_hal: FB-OVF
+11:56:30.379 cam_hal: FB-OVF
+11:56:36.478 [comm] seq=24 sent=24 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:56:40.682 cam_hal: FB-OVF
+11:56:40.683 cam_hal: FB-OVF
+11:56:47.196 [comm] seq=34 sent=34 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:56:56.571 [comm] seq=44 sent=44 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:57:00.074 cam_hal: FB-OVF
+11:57:00.074 cam_hal: FB-OVF
+11:57:06.610 [comm] seq=54 sent=54 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:57:17.013 [comm] seq=64 sent=64 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:57:23.169 cam_hal: FB-OVF
+11:57:23.169 cam_hal: FB-OVF
+11:57:27.540 [comm] seq=74 sent=74 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:57:36.696 [comm] seq=84 sent=84 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:57:38.617 cam_hal: FB-OVF
+11:57:38.617 cam_hal: FB-OVF
+11:57:38.819 cam_hal: FB-OVF
+11:57:39.024 cam_hal: FB-OVF
+11:57:39.024 cam_hal: FB-OVF
+11:57:39.227 cam_hal: FB-OVF
+11:57:40.785 cam_hal: FB-OVF
+11:57:40.786 cam_hal: FB-OVF
+11:57:42.536 cam_hal: FB-OVF
+11:57:42.536 cam_hal: FB-OVF
+11:57:42.944 cam_hal: FB-OVF
+11:57:43.150 cam_hal: FB-OVF
+11:57:43.355 cam_hal: FB-OVF
+11:57:43.356 cam_hal: FB-OVF
+11:57:43.559 cam_hal: FB-OVF
+11:57:44.721 cam_hal: FB-OVF
+11:57:44.722 cam_hal: FB-OVF
+11:57:44.722 cam_hal: FB-OVF
+11:57:46.952 [comm] seq=94 sent=94 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:57:48.849 cam_hal: FB-OVF
+11:57:48.850 cam_hal: FB-OVF
+11:57:49.867 cam_hal: FB-OVF
+11:57:50.991 cam_hal: FB-OVF
+11:57:51.196 cam_hal: FB-OVF
+11:57:51.196 cam_hal: FB-OVF
+11:57:51.400 cam_hal: FB-OVF
+11:57:51.400 cam_hal: FB-OVF
+11:57:57.261 [comm] seq=104 sent=104 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:58:06.776 [comm] seq=114 sent=114 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:58:10.030 cam_hal: FB-OVF
+11:58:10.030 cam_hal: FB-OVF
+11:58:11.047 cam_hal: FB-OVF
+11:58:12.153 cam_hal: FB-OVF
+11:58:13.177 cam_hal: FB-OVF
+11:58:14.271 cam_hal: FB-OVF
+11:58:14.271 cam_hal: FB-OVF
+11:58:14.271 cam_hal: FB-OVF
+11:58:14.271 cam_hal: FB-OVF
+11:58:16.349 cam_hal: FB-OVF
+11:58:16.349 cam_hal: FB-OVF
+11:58:16.760 [comm] seq=124 sent=124 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:58:16.966 cam_hal: FB-OVF
+11:58:17.171 cam_hal: FB-OVF
+11:58:17.171 cam_hal: FB-OVF
+11:58:17.375 cam_hal: FB-OVF
+11:58:18.512 cam_hal: FB-OVF
+11:58:18.512 cam_hal: FB-OVF
+11:58:18.512 cam_hal: FB-OVF
+11:58:20.719 cam_hal: FB-OVF
+11:58:20.719 cam_hal: FB-OVF
+11:58:26.828 [comm] seq=134 sent=134 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:58:27.439 cam_hal: FB-OVF
+11:58:27.439 cam_hal: FB-OVF
+11:58:27.439 cam_hal: FB-OVF
+11:58:27.848 cam_hal: FB-OVF
+11:58:29.024 cam_hal: FB-OVF
+11:58:29.024 cam_hal: FB-OVF
+11:58:29.024 cam_hal: FB-OVF
+11:58:29.024 cam_hal: FB-OVF
+11:58:29.229 cam_hal: FB-OVF
+11:58:29.434 cam_hal: FB-OVF
+11:58:29.639 cam_hal: FB-OVF
+11:58:29.639 cam_hal: FB-OVF
+11:58:29.842 cam_hal: FB-OVF
+11:58:30.919 cam_hal: FB-OVF
+11:58:30.919 cam_hal: FB-OVF
+11:58:30.919 cam_hal: FB-OVF
+11:58:30.919 cam_hal: FB-OVF
+11:58:31.327 cam_hal: FB-OVF
+11:58:31.531 cam_hal: FB-OVF
+11:58:31.732 cam_hal: FB-OVF
+11:58:31.939 cam_hal: FB-OVF
+11:58:31.939 cam_hal: FB-OVF
+11:58:33.084 cam_hal: FB-OVF
+11:58:33.085 cam_hal: FB-OVF
+11:58:33.085 cam_hal: FB-OVF
+11:58:33.085 cam_hal: FB-OVF
+11:58:35.429 cam_hal: FB-OVF
+11:58:35.429 cam_hal: FB-OVF
+11:58:36.041 cam_hal: FB-OVF
+11:58:36.041 cam_hal: FB-OVF
+11:58:37.406 [comm] seq=144 sent=144 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:58:37.406 cam_hal: FB-OVF
+11:58:37.406 cam_hal: FB-OVF
+11:58:45.926 cam_hal: FB-OVF
+11:58:45.926 cam_hal: FB-OVF
+11:58:46.956 [comm] seq=154 sent=154 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:58:54.417 [tof] no reading for 5 s: set-up again ok
+11:58:56.910 [comm] seq=164 sent=164 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:58:57.320 cam_hal: FB-OVF
+11:58:57.523 cam_hal: FB-OVF
+11:58:58.868 cam_hal: FB-OVF
+11:58:58.868 cam_hal: FB-OVF
+11:58:59.682 > status
+11:59:01.096 [status] node 1 · camera=ok tof=ok radar=ok (engineering mode) · wifi up ch 6 · gateway not yet · face 2
+11:59:01.097 [status] presence AI: 92% sure someone is seated
+11:59:05.055 cam_hal: FB-OVF
+11:59:05.055 cam_hal: FB-OVF
+11:59:07.237 [comm] seq=175 sent=175 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:59:15.664 cam_hal: FB-OVF
+11:59:15.664 cam_hal: FB-OVF
+11:59:15.664 cam_hal: FB-OVF
+11:59:16.074 cam_hal: FB-OVF
+11:59:17.784 [comm] seq=185 sent=185 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:59:17.785 cam_hal: FB-OVF
+11:59:17.992 cam_hal: FB-OVF
+11:59:18.196 cam_hal: FB-OVF
+11:59:18.604 cam_hal: FB-OVF
+11:59:18.812 cam_hal: FB-OVF
+11:59:20.030 cam_hal: FB-OVF
+11:59:20.030 cam_hal: FB-OVF
+11:59:20.030 cam_hal: FB-OVF
+11:59:20.030 cam_hal: FB-OVF
+11:59:20.030 cam_hal: FB-OVF
+11:59:20.030 cam_hal: FB-OVF
+11:59:20.233 cam_hal: FB-OVF
+11:59:20.233 cam_hal: FB-OVF
+11:59:20.440 cam_hal: FB-OVF
+11:59:20.850 cam_hal: FB-OVF
+11:59:20.850 cam_hal: FB-OVF
+11:59:21.981 cam_hal: FB-OVF
+11:59:21.981 cam_hal: FB-OVF
+11:59:21.981 cam_hal: FB-OVF
+11:59:21.981 cam_hal: FB-OVF
+11:59:21.981 cam_hal: FB-OVF
+11:59:21.981 cam_hal: FB-OVF
+11:59:22.392 cam_hal: FB-OVF
+11:59:22.393 cam_hal: FB-OVF
+11:59:26.950 [comm] seq=195 sent=195 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:59:36.906 [comm] seq=205 sent=205 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:59:38.826 cam_hal: FB-OVF
+11:59:38.826 cam_hal: FB-OVF
+11:59:43.365 cam_hal: FB-OVF
+11:59:43.570 cam_hal: FB-OVF
+11:59:47.227 [comm] seq=215 sent=215 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:59:57.993 [comm] seq=225 sent=225 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:00:00.270 cam_hal: FB-OVF
+12:00:00.270 cam_hal: FB-OVF
+12:00:07.084 [comm] seq=235 sent=235 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:00:10.976 cam_hal: FB-OVF
+12:00:11.589 cam_hal: FB-OVF
+12:00:12.746 cam_hal: FB-OVF
+12:00:12.746 cam_hal: FB-OVF
+12:00:12.746 cam_hal: FB-OVF
+12:00:12.746 cam_hal: FB-OVF
+12:00:12.746 cam_hal: FB-OVF
+12:00:12.746 cam_hal: FB-OVF
+12:00:12.746 cam_hal: FB-OVF
+12:00:12.950 cam_hal: FB-OVF
+12:00:13.157 cam_hal: FB-OVF
+12:00:13.157 cam_hal: FB-OVF
+12:00:13.157 cam_hal: FB-OVF
+12:00:13.358 cam_hal: FB-OVF
+12:00:13.563 cam_hal: FB-OVF
+12:00:13.767 cam_hal: FB-OVF
+12:00:13.767 cam_hal: FB-OVF
+12:00:14.818 cam_hal: FB-OVF
+12:00:14.818 cam_hal: FB-OVF
+12:00:14.818 cam_hal: FB-OVF
+12:00:14.818 cam_hal: FB-OVF
+12:00:14.818 cam_hal: FB-OVF
+12:00:14.818 cam_hal: FB-OVF
+12:00:15.022 cam_hal: FB-OVF
+12:00:15.227 cam_hal: FB-OVF
+12:00:15.431 cam_hal: FB-OVF
+12:00:15.636 cam_hal: FB-OVF
+12:00:15.842 cam_hal: FB-OVF
+12:00:15.842 cam_hal: FB-OVF
+12:00:16.939 cam_hal: FB-OVF
+12:00:17.143 [comm] seq=245 sent=245 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:00:25.592 cam_hal: FB-OVF
+12:00:25.592 cam_hal: FB-OVF
+12:00:27.485 [comm] seq=255 sent=255 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:00:37.217 [comm] seq=265 sent=265 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:00:47.284 [comm] seq=275 sent=275 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:00:52.462 cam_hal: FB-OVF
+12:00:53.684 cam_hal: FB-OVF
+12:00:53.684 cam_hal: FB-OVF
+12:00:53.684 cam_hal: FB-OVF
+12:00:55.667 cam_hal: FB-OVF
+12:00:55.667 cam_hal: FB-OVF
+12:00:55.667 cam_hal: FB-OVF
+12:00:55.667 cam_hal: FB-OVF
+12:00:57.904 cam_hal: FB-OVF
+12:00:57.904 cam_hal: FB-OVF
+12:00:57.904 cam_hal: FB-OVF
+12:00:57.904 [comm] seq=285 sent=285 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:00:57.904 cam_hal: FB-OVF
+12:00:58.310 cam_hal: FB-OVF
+12:00:58.511 cam_hal: FB-OVF
+12:01:04.166 cam_hal: FB-OVF
+12:01:04.166 cam_hal: FB-OVF
+12:01:06.216 cam_hal: FB-OVF
+12:01:06.216 cam_hal: FB-OVF
+12:01:06.216 cam_hal: FB-OVF
+12:01:06.216 cam_hal: FB-OVF
+12:01:06.216 cam_hal: FB-OVF
+12:01:06.216 cam_hal: FB-OVF
+12:01:06.625 cam_hal: FB-OVF
+12:01:06.625 cam_hal: FB-OVF
+12:01:06.829 cam_hal: FB-OVF
+12:01:08.178 [comm] seq=295 sent=295 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:01:08.178 cam_hal: FB-OVF
+12:01:08.178 cam_hal: FB-OVF
+12:01:08.178 cam_hal: FB-OVF
+12:01:09.198 cam_hal: FB-OVF
+12:01:10.338 cam_hal: FB-OVF
+12:01:10.339 cam_hal: FB-OVF
+12:01:11.151 cam_hal: FB-OVF
+12:01:11.354 cam_hal: FB-OVF
+12:01:11.354 cam_hal: FB-OVF
+12:01:12.601 cam_hal: FB-OVF
+12:01:12.602 cam_hal: FB-OVF
+12:01:17.384 [comm] seq=305 sent=305 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:01:18.669 cam_hal: FB-OVF
+12:01:18.875 cam_hal: FB-OVF
+12:01:19.281 cam_hal: FB-OVF
+12:01:19.281 cam_hal: FB-OVF
+12:01:19.483 cam_hal: FB-OVF
+12:01:19.483 cam_hal: FB-OVF
+12:01:19.686 cam_hal: FB-OVF
+12:01:20.864 cam_hal: FB-OVF
+12:01:20.864 cam_hal: FB-OVF
+12:01:20.864 cam_hal: FB-OVF
+12:01:20.864 cam_hal: FB-OVF
+12:01:20.864 cam_hal: FB-OVF
+12:01:20.864 cam_hal: FB-OVF
+12:01:20.864 cam_hal: FB-OVF
+12:01:27.360 [comm] seq=315 sent=315 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:01:37.742 [comm] seq=325 sent=325 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:01:42.445 cam_hal: FB-OVF
+12:01:42.445 cam_hal: FB-OVF
+12:01:42.855 cam_hal: FB-OVF
+12:01:42.855 cam_hal: FB-OVF
+12:01:44.769 cam_hal: FB-OVF
+12:01:44.769 cam_hal: FB-OVF
+12:01:46.950 cam_hal: FB-OVF
+12:01:46.950 cam_hal: FB-OVF
+12:01:47.151 cam_hal: FB-OVF
+12:01:47.151 cam_hal: FB-OVF
+12:01:48.315 [comm] seq=335 sent=335 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:01:48.315 cam_hal: FB-OVF
+12:01:48.315 cam_hal: FB-OVF
+12:01:56.914 cam_hal: FB-OVF
+12:01:56.914 cam_hal: FB-OVF
+12:01:56.914 cam_hal: FB-OVF
+12:01:56.914 cam_hal: FB-OVF
+12:01:57.522 [comm] seq=345 sent=345 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:02:07.403 [comm] seq=355 sent=355 lost=0 retries=0 out_edges=0 wifi=up ch=6
+12:02:12.060 [record_run] port lost, Supabase logging goes on
+13:14:47.926 [record_run] the board's port went away

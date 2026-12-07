@@ -41,7 +41,7 @@ TOF_EMPTY = 1396
 NODE_AI_PERSON_PCT, GD_AI_NONE = 50, 255  # gateway config.h / protocol.h: the node's score that counts as "seated"
 # Missing ToF readings (0 mm) must not decide the answer. In the first recordings the ToF almost never missed, so
 # feature 36 (share of valid readings) had sigma 0.0068 and 30 % missing became -44 sigma: on 7 Dec 04:15 that alone
-# turned an empty desk IN_USE for 3 h (logs/system-runs/2026-12-06_8h/run.md). So each training window also gets
+# turned an empty desk IN_USE for 3 h in an overnight run (its logs were later deleted). So each training window also gets
 # TOF_DROP_COPIES copies with a random 5-100 % of its ToF readings set to 0, same label, and no feature's sigma may be
 # below SIGMA_FLOOR. Test windows are never changed.
 TOF_DROP_COPIES, SIGMA_FLOOR = 2, 0.02

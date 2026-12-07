@@ -1,0 +1,237 @@
+# wifi-loss-fix started 2026-12-07T14:14:37, 15.0 min, demo=on
+14:14:38.329 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=151296 psram=8372368
+14:14:38.330 D01 IN_USE person=0 score=0.01 (node AI) present=0s absent=8s face=0 ai=none tof_empty=1396mm rx=25 lost=0 dup=0 reboots=0
+14:14:42.412 > state
+14:14:44.002 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150932 psram=8372368
+14:14:44.002 D01 IN_USE person=1 score=0.84 (node AI) present=3s absent=0s face=0 ai=none tof_empty=1396mm rx=30 lost=0 dup=0 reboots=0
+14:14:57.516 > state
+14:14:58.950 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150932 psram=8372368
+14:14:58.951 D01 IN_USE person=1 score=0.99 (node AI) present=18s absent=0s face=0 ai=none tof_empty=1396mm rx=45 lost=0 dup=0 reboots=0
+14:15:09.338 [room] {"co2_ppm":964,"temp_c":24.0,"rh":89.6,"lux":62,"sound_level":146,"sound_peak":537}
+14:15:12.129 > state
+14:15:13.560 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150932 psram=8372368
+14:15:13.560 D01 IN_USE person=1 score=0.99 (node AI) present=3s absent=0s face=0 ai=none tof_empty=1396mm rx=60 lost=0 dup=0 reboots=0
+14:15:26.904 > state
+14:15:28.341 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150932 psram=8372368
+14:15:28.342 D01 IN_USE person=0 score=0.00 (node AI) present=0s absent=5s face=0 ai=none tof_empty=1396mm rx=75 lost=0 dup=0 reboots=0
+14:15:32.309 [desk] D01 photo requested
+14:15:32.309 [photo] D01 58485 bytes
+14:15:35.057 [vision] 58485-byte photo, HTTP 200 in 3395 ms
+14:15:35.057 [vision] D01 -> empty
+14:15:35.057 [desk] D01 IN_USE -> FREE (empty)
+14:15:41.518 > state
+14:15:42.999 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150776 psram=8371836
+14:15:42.999 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=20s face=2 ai=empty tof_empty=1396mm rx=98 lost=0 dup=0 reboots=0
+14:15:56.442 > state
+14:15:57.908 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150776 psram=8371836
+14:15:57.909 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=35s face=2 ai=empty tof_empty=1396mm rx=112 lost=0 dup=0 reboots=0
+14:16:10.344 [room] {"co2_ppm":1228,"temp_c":24.1,"rh":89.5,"lux":62,"sound_level":174,"sound_peak":636}
+14:16:11.362 > state
+14:16:12.873 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150776 psram=8371868
+14:16:12.873 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=50s face=2 ai=empty tof_empty=1396mm rx=127 lost=0 dup=0 reboots=0
+14:16:26.123 > state
+14:16:27.590 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150776 psram=8371868
+14:16:27.590 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=65s face=2 ai=empty tof_empty=1396mm rx=142 lost=0 dup=0 reboots=0
+14:16:40.639 > state
+14:16:42.121 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150776 psram=8371868
+14:16:42.121 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=79s face=2 ai=empty tof_empty=1396mm rx=157 lost=0 dup=0 reboots=0
+14:16:57.780 > state
+14:16:59.210 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150776 psram=8371868
+14:16:59.210 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=96s face=2 ai=empty tof_empty=1396mm rx=174 lost=0 dup=0 reboots=0
+14:17:09.698 [room] {"co2_ppm":1473,"temp_c":24.2,"rh":89.3,"lux":62,"sound_level":107,"sound_peak":468}
+14:17:12.692 > state
+14:17:14.064 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150776 psram=8371868
+14:17:14.064 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=111s face=2 ai=empty tof_empty=1396mm rx=189 lost=0 dup=0 reboots=0
+14:17:18.077 [room] SCD41 single shot gave no reading
+14:17:27.482 > state
+14:17:28.994 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150776 psram=8371868
+14:17:28.994 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=126s face=2 ai=empty tof_empty=1396mm rx=203 lost=0 dup=0 reboots=0
+14:17:42.197 > state
+14:17:43.555 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150776 psram=8372380
+14:17:43.555 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=141s face=2 ai=empty tof_empty=1396mm rx=218 lost=0 dup=0 reboots=0
+14:17:56.969 > state
+14:17:58.422 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150776 psram=8372380
+14:17:58.422 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=155s face=2 ai=empty tof_empty=1396mm rx=233 lost=0 dup=0 reboots=0
+14:18:10.797 [room] {"co2_ppm":1473,"temp_c":24.2,"rh":89.3,"lux":45,"sound_level":117,"sound_peak":567}
+14:18:11.608 > state
+14:18:13.105 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150776 psram=8372380
+14:18:13.105 D01 FREE   person=0 score=0.01 (node AI) present=0s absent=170s face=2 ai=empty tof_empty=1396mm rx=248 lost=0 dup=0 reboots=0
+14:18:26.182 > state
+14:18:27.629 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150776 psram=8372380
+14:18:27.630 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=185s face=2 ai=empty tof_empty=1396mm rx=262 lost=0 dup=2 reboots=0
+14:18:33.877 [wifi] lost: ESP-NOW stays on channel 6, rejoin tried every 15 s
+14:18:41.051 > state
+14:18:42.468 demo=on pending_rows=0 wifi=DOWN ch=6 ip=0.0.0.0 heap_internal=191736 psram=8373556
+14:18:42.468 D01 FREE   person=1 score=1.00 (node AI) present=5s absent=0s face=2 ai=empty tof_empty=1396mm rx=276 lost=1 dup=4 reboots=0
+14:18:42.469 [desk] D01 FREE -> IN_USE (seated)
+14:18:54.946 [desk] D01 IN_USE -> AWAY (no_ai)
+14:18:57.884 > state
+14:18:59.345 demo=on pending_rows=2 wifi=DOWN ch=6 ip=0.0.0.0 heap_internal=191352 psram=8373556
+14:18:59.346 D01 AWAY   person=0 score=0.00 (node AI) present=0s absent=13s face=1 ai=none tof_empty=1396mm rx=295 lost=3 dup=15 reboots=0
+14:19:05.692 [desk] D01 AWAY -> AWAY (warning_sent)
+14:19:09.792 [room] {"co2_ppm":902,"temp_c":24.2,"rh":89.3,"lux":62,"sound_level":177,"sound_peak":625}
+14:19:12.712 > state
+14:19:14.213 demo=on pending_rows=4 wifi=DOWN ch=6 ip=0.0.0.0 heap_internal=190740 psram=8373556
+14:19:14.213 D01 AWAY   person=0 score=0.00 (node AI) present=0s absent=28s face=1 ai=none tof_empty=1396mm rx=308 lost=3 dup=17 reboots=0
+14:19:14.823 [desk] D01 AWAY -> FREE (timeout)
+14:19:27.545 > state
+14:19:29.197 demo=on pending_rows=5 wifi=DOWN ch=6 ip=0.0.0.0 heap_internal=190548 psram=8373556
+14:19:29.197 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=43s face=2 ai=none tof_empty=1396mm rx=322 lost=4 dup=21 reboots=0
+14:19:41.898 > state
+14:19:43.313 demo=on pending_rows=5 wifi=DOWN ch=6 ip=0.0.0.0 heap_internal=190548 psram=8373556
+14:19:43.313 D01 FREE   person=0 score=0.05 (node AI) present=0s absent=57s face=2 ai=none tof_empty=1396mm rx=336 lost=5 dup=24 reboots=0
+14:19:56.808 > state
+14:19:58.306 demo=on pending_rows=5 wifi=DOWN ch=6 ip=0.0.0.0 heap_internal=190548 psram=8373556
+14:19:58.306 D01 FREE   person=0 score=0.01 (node AI) present=0s absent=8s face=2 ai=none tof_empty=1396mm rx=350 lost=6 dup=28 reboots=0
+14:20:04.441 [desk] D01 FREE -> IN_USE (seated)
+14:20:10.691 [room] {"co2_ppm":1243,"temp_c":24.2,"rh":89.2,"lux":61,"sound_level":171,"sound_peak":530}
+14:20:11.500 > state
+14:20:12.964 demo=on pending_rows=7 wifi=DOWN ch=6 ip=0.0.0.0 heap_internal=190212 psram=8373556
+14:20:12.965 D01 IN_USE person=0 score=0.29 (node AI) present=0s absent=6s face=0 ai=none tof_empty=1396mm rx=364 lost=7 dup=33 reboots=0
+14:20:15.114 [desk] D01 IN_USE -> AWAY (no_ai)
+14:20:19.358 [room] SCD41 single shot gave no reading
+14:20:26.309 > state
+14:20:27.825 demo=on pending_rows=8 wifi=DOWN ch=6 ip=0.0.0.0 heap_internal=190020 psram=8373556
+14:20:27.826 D01 AWAY   person=1 score=0.86 (node AI) present=1s absent=0s face=1 ai=none tof_empty=1396mm rx=386 lost=8 dup=37 reboots=0
+14:20:30.527 [desk] D01 AWAY -> IN_USE (returned)
+14:20:33.779 [espnow] D01 cmd 1 failed after 3 retries
+14:20:36.628 [espnow] D01 cmd 1 failed after 3 retries
+14:20:39.993 [espnow] D01 cmd 1 failed after 3 retries
+14:20:40.400 [desk] D01 IN_USE -> OFFLINE (no_reports)
+14:20:43.015 > state
+14:20:44.588 demo=on pending_rows=10 wifi=DOWN ch=6 ip=0.0.0.0 heap_internal=189636 psram=8373556
+14:20:44.588 D01 IN_USE OFFLINE person=1 score=0.97 (node AI) present=17s absent=0s face=1 ai=none tof_empty=1396mm rx=389 lost=9 dup=39 reboots=0
+14:20:52.963 [desk] D01 OFFLINE -> IN_USE (back_online)
+14:20:52.963 [desk] D01 IN_USE -> IN_USE (node_rebooted)
+14:20:57.756 > state
+14:20:59.413 demo=on pending_rows=12 wifi=DOWN ch=6 ip=0.0.0.0 heap_internal=189236 psram=8373556
+14:20:59.413 D01 IN_USE person=1 score=1.00 (baseline) present=3s absent=0s face=0 ai=none tof_empty=1396mm rx=401 lost=9 dup=39 reboots=1
+14:21:09.946 [room] {"co2_ppm":1243,"temp_c":24.2,"rh":89.2,"lux":61,"sound_level":160,"sound_peak":1978}
+14:21:12.589 > state
+14:21:14.040 demo=on pending_rows=13 wifi=DOWN ch=6 ip=0.0.0.0 heap_internal=189092 psram=8373556
+14:21:14.040 D01 IN_USE person=1 score=1.00 (node AI) present=10s absent=0s face=0 ai=none tof_empty=1396mm rx=416 lost=9 dup=42 reboots=1
+14:21:20.050 [wifi] back after 166 s, channel 6
+14:21:20.863 [discord] warning waited too long (internet down?): dropped, its times would be wrong
+14:21:27.276 > state
+14:21:28.820 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372320
+14:21:28.820 D01 IN_USE person=0 score=0.46 (node AI) present=0s absent=0s face=0 ai=none tof_empty=1396mm rx=431 lost=9 dup=42 reboots=1
+14:21:42.082 > state
+14:21:43.579 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372320
+14:21:43.579 D01 IN_USE person=1 score=0.96 (node AI) present=1s absent=0s face=0 ai=none tof_empty=1396mm rx=446 lost=9 dup=42 reboots=1
+14:21:56.999 > state
+14:21:58.460 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372320
+14:21:58.460 D01 IN_USE person=0 score=0.00 (node AI) present=0s absent=8s face=0 ai=none tof_empty=1396mm rx=460 lost=9 dup=42 reboots=1
+14:21:58.663 [desk] D01 photo requested
+14:21:58.865 [photo] D01 12969 bytes
+14:22:02.276 [vision] 12969-byte photo, HTTP 200 in 3145 ms
+14:22:02.277 [vision] D01 -> empty
+14:22:02.277 [desk] D01 IN_USE -> FREE (empty)
+14:22:10.521 [room] {"co2_ppm":964,"temp_c":24.2,"rh":89.3,"lux":62,"sound_level":145,"sound_peak":955}
+14:22:13.491 > state
+14:22:15.023 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371808
+14:22:15.023 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=25s face=2 ai=empty tof_empty=1396mm rx=477 lost=9 dup=42 reboots=1
+14:22:28.323 > state
+14:22:29.821 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371808
+14:22:29.821 D01 FREE   person=0 score=0.00 (node AI) present=0s absent=39s face=2 ai=empty tof_empty=1396mm rx=492 lost=9 dup=42 reboots=1
+14:22:42.477 [desk] D01 FREE -> IN_USE (seated)
+14:22:43.082 > state
+14:22:44.518 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371808
+14:22:44.518 D01 IN_USE person=1 score=0.96 (node AI) present=5s absent=0s face=2 ai=empty tof_empty=1396mm rx=507 lost=9 dup=42 reboots=1
+14:22:57.821 > state
+14:22:59.339 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371808
+14:22:59.339 D01 IN_USE person=0 score=0.45 (node AI) present=0s absent=3s face=0 ai=empty tof_empty=1396mm rx=521 lost=9 dup=42 reboots=1
+14:23:10.235 [room] {"co2_ppm":1262,"temp_c":24.2,"rh":89.2,"lux":62,"sound_level":161,"sound_peak":535}
+14:23:12.383 > state
+14:23:13.783 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371808
+14:23:13.783 D01 IN_USE person=1 score=0.61 (node AI) present=2s absent=0s face=0 ai=empty tof_empty=1396mm rx=536 lost=9 dup=42 reboots=1
+14:23:27.244 > state
+14:23:28.691 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371840
+14:23:28.691 D01 IN_USE person=0 score=0.16 (node AI) present=0s absent=5s face=0 ai=empty tof_empty=1396mm rx=551 lost=9 dup=42 reboots=1
+14:23:42.004 > state
+14:23:43.422 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371840
+14:23:43.422 D01 IN_USE person=1 score=0.97 (node AI) present=7s absent=0s face=0 ai=empty tof_empty=1396mm rx=566 lost=9 dup=42 reboots=1
+14:23:56.769 > state
+14:23:58.183 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371840
+14:23:58.183 D01 IN_USE person=1 score=1.00 (node AI) present=22s absent=0s face=0 ai=empty tof_empty=1396mm rx=580 lost=9 dup=42 reboots=1
+14:24:13.448 [room] {"co2_ppm":1439,"temp_c":24.3,"rh":89.3,"lux":62,"sound_level":150,"sound_peak":612}
+14:24:13.449 > state
+14:24:14.819 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:24:14.820 D01 IN_USE person=1 score=0.56 (node AI) present=1s absent=0s face=0 ai=empty tof_empty=1396mm rx=597 lost=9 dup=42 reboots=1
+14:24:28.142 > state
+14:24:29.497 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:24:29.497 D01 IN_USE person=1 score=0.98 (node AI) present=8s absent=0s face=0 ai=empty tof_empty=1396mm rx=612 lost=9 dup=42 reboots=1
+14:24:42.911 > state
+14:24:44.405 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:24:44.405 D01 IN_USE person=1 score=0.99 (node AI) present=22s absent=0s face=0 ai=empty tof_empty=1396mm rx=626 lost=9 dup=42 reboots=1
+14:24:57.582 > state
+14:24:59.110 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:24:59.111 D01 IN_USE person=1 score=0.99 (node AI) present=37s absent=0s face=0 ai=empty tof_empty=1396mm rx=641 lost=9 dup=42 reboots=1
+14:25:11.448 [room] {"co2_ppm":1531,"temp_c":24.3,"rh":89.2,"lux":62,"sound_level":119,"sound_peak":538}
+14:25:12.461 > state
+14:25:13.875 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:25:13.876 D01 IN_USE person=1 score=0.99 (node AI) present=52s absent=0s face=0 ai=empty tof_empty=1396mm rx=656 lost=9 dup=42 reboots=1
+14:25:19.899 [room] SCD41 single shot gave no reading
+14:25:27.110 > state
+14:25:28.608 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:25:28.608 D01 IN_USE person=1 score=1.00 (node AI) present=67s absent=0s face=0 ai=empty tof_empty=1396mm rx=671 lost=9 dup=42 reboots=1
+14:25:42.032 > state
+14:25:43.501 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:25:43.501 D01 IN_USE person=1 score=0.99 (node AI) present=81s absent=0s face=0 ai=empty tof_empty=1396mm rx=686 lost=9 dup=42 reboots=1
+14:25:59.068 > state
+14:26:00.485 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:26:00.485 D01 IN_USE person=1 score=0.99 (node AI) present=98s absent=0s face=0 ai=empty tof_empty=1396mm rx=703 lost=9 dup=42 reboots=1
+14:26:10.654 [room] {"co2_ppm":1531,"temp_c":24.3,"rh":89.2,"lux":62,"sound_level":196,"sound_peak":1468}
+14:26:13.597 > state
+14:26:15.108 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:26:15.108 D01 IN_USE person=1 score=0.99 (node AI) present=113s absent=0s face=0 ai=empty tof_empty=1396mm rx=717 lost=9 dup=42 reboots=1
+14:26:28.215 > state
+14:26:29.657 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:26:29.657 D01 IN_USE person=1 score=0.97 (node AI) present=128s absent=0s face=0 ai=empty tof_empty=1396mm rx=732 lost=9 dup=42 reboots=1
+14:26:42.600 > state
+14:26:44.194 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:26:44.194 D01 IN_USE person=1 score=1.00 (node AI) present=142s absent=0s face=0 ai=empty tof_empty=1396mm rx=746 lost=9 dup=42 reboots=1
+14:26:57.446 > state
+14:26:58.940 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:26:58.940 D01 IN_USE person=1 score=1.00 (node AI) present=157s absent=0s face=0 ai=empty tof_empty=1396mm rx=761 lost=9 dup=42 reboots=1
+14:27:11.367 [room] {"co2_ppm":910,"temp_c":24.3,"rh":89.6,"lux":62,"sound_level":167,"sound_peak":800}
+14:27:12.181 > state
+14:27:13.615 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:27:13.615 D01 IN_USE person=1 score=0.98 (node AI) present=172s absent=0s face=0 ai=empty tof_empty=1396mm rx=776 lost=9 dup=42 reboots=1
+14:27:29.157 > state
+14:27:30.607 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372352
+14:27:30.607 D01 IN_USE person=1 score=0.97 (node AI) present=189s absent=0s face=0 ai=empty tof_empty=1396mm rx=793 lost=9 dup=42 reboots=1
+14:27:43.693 > state
+14:27:45.165 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8372384
+14:27:45.165 D01 IN_USE person=0 score=0.05 (node AI) present=0s absent=5s face=0 ai=empty tof_empty=1396mm rx=807 lost=9 dup=42 reboots=1
+14:27:49.041 [desk] D01 photo requested
+14:27:49.041 [photo] D01 15211 bytes
+14:27:51.377 [vision] 15211-byte photo, HTTP 200 in 2973 ms
+14:27:51.377 [vision] D01 -> person
+14:27:58.581 > state
+14:27:59.968 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371840
+14:27:59.968 D01 IN_USE person=0 score=0.31 (node AI) present=0s absent=3s face=0 ai=empty tof_empty=1396mm rx=822 lost=9 dup=42 reboots=1
+14:28:11.181 [room] {"co2_ppm":1371,"temp_c":24.3,"rh":89.5,"lux":62,"sound_level":192,"sound_peak":765}
+14:28:14.238 > state
+14:28:15.770 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371840
+14:28:15.770 D01 IN_USE person=1 score=0.68 (node AI) present=14s absent=0s face=0 ai=empty tof_empty=1396mm rx=838 lost=9 dup=42 reboots=1
+14:28:29.240 > state
+14:28:30.814 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371840
+14:28:30.814 D01 IN_USE person=1 score=0.96 (node AI) present=10s absent=0s face=0 ai=empty tof_empty=1396mm rx=853 lost=9 dup=42 reboots=1
+14:28:43.977 > state
+14:28:45.499 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371840
+14:28:45.499 D01 IN_USE person=1 score=0.64 (node AI) present=0s absent=0s face=0 ai=empty tof_empty=1396mm rx=867 lost=9 dup=42 reboots=1
+14:28:58.433 > state
+14:28:59.928 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371840
+14:28:59.928 D01 IN_USE person=1 score=0.50 (node AI) present=6s absent=0s face=0 ai=empty tof_empty=1396mm rx=882 lost=9 dup=42 reboots=1
+14:29:11.074 [room] {"co2_ppm":1500,"temp_c":24.3,"rh":89.5,"lux":62,"sound_level":137,"sound_peak":787}
+14:29:13.216 > state
+14:29:14.719 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371840
+14:29:14.719 D01 IN_USE person=1 score=0.71 (node AI) present=0s absent=0s face=0 ai=empty tof_empty=1396mm rx=897 lost=9 dup=42 reboots=1
+14:29:27.857 > state
+14:29:29.262 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=150732 psram=8371840
+14:29:29.262 D01 IN_USE person=0 score=0.10 (node AI) present=0s absent=1s face=0 ai=empty tof_empty=1396mm rx=911 lost=9 dup=42 reboots=1
+14:29:37.300 [desk] D01 photo requested
+14:29:37.300 [photo] D01 15929 bytes
+14:29:39.120 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=105632 psram=8327948
+14:29:39.120 D01 IN_USE person=1 score=0.70 (node AI) present=0s absent=0s face=0 ai=empty tof_empty=1396mm rx=922 lost=9 dup=42 reboots=1
+# ended 2026-12-07T14:29:39

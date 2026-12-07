@@ -1,0 +1,97 @@
+# block-a-node started 2026-12-07T11:51:55, 25.0 min, demo=on
+11:51:56.210 commands: 0 | 1 | 2 | p <us> | set <face> <us> | faces | faces reset | soak | status
+11:52:00.244 > status
+11:52:01.625 [status] node 1 · camera=ok tof=ok radar=ok (engineering mode) · wifi up ch 6 · gateway not yet · face 2
+11:52:01.625 [status] presence AI: 57% sure someone is seated
+11:52:03.521 [comm] seq=34 sent=34 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:52:03.521 cam_hal: FB-OVF
+11:52:03.521 cam_hal: FB-OVF
+11:52:05.753 cam_hal: FB-OVF
+11:52:05.753 cam_hal: FB-OVF
+11:52:06.570 cam_hal: FB-OVF
+11:52:06.570 cam_hal: FB-OVF
+11:52:08.077 cam_hal: FB-OVF
+11:52:08.077 cam_hal: FB-OVF
+11:52:10.278 cam_hal: FB-OVF
+11:52:10.279 cam_hal: FB-OVF
+11:52:10.484 cam_hal: FB-OVF
+11:52:10.690 cam_hal: FB-OVF
+11:52:12.055 cam_hal: FB-OVF
+11:52:12.055 cam_hal: FB-OVF
+11:52:12.667 [comm] seq=44 sent=44 lost=0 retries=0 out_edges=0 wifi=up ch=6
+11:52:12.871 cam_hal: FB-OVF
+11:52:12.871 cam_hal: FB-OVF
+11:52:14.582 cam_hal: FB-OVF
+11:52:14.582 cam_hal: FB-OVF
+11:52:16.376 cam_hal: FB-OVF
+11:52:16.376 cam_hal: FB-OVF
+11:52:16.376 cam_hal: FB-OVF
+11:52:16.376 cam_hal: FB-OVF
+11:52:22.761 cam_hal: FB-OVF
+11:52:22.761 cam_hal: FB-OVF
+11:52:22.761 [comm] seq=54 sent=54 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:52:24.879 cam_hal: FB-OVF
+11:52:24.879 cam_hal: FB-OVF
+11:52:27.080 cam_hal: FB-OVF
+11:52:27.080 cam_hal: FB-OVF
+11:52:29.210 cam_hal: FB-OVF
+11:52:29.210 cam_hal: FB-OVF
+11:52:29.822 cam_hal: FB-OVF
+11:52:29.823 cam_hal: FB-OVF
+11:52:31.456 cam_hal: FB-OVF
+11:52:31.456 cam_hal: FB-OVF
+11:52:31.456 cam_hal: FB-OVF
+11:52:31.456 cam_hal: FB-OVF
+11:52:31.456 cam_hal: FB-OVF
+11:52:31.658 cam_hal: FB-OVF
+11:52:33.986 [comm] seq=64 sent=64 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:52:33.986 cam_hal: FB-OVF
+11:52:33.986 cam_hal: FB-OVF
+11:52:42.735 [comm] seq=74 sent=74 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:52:52.884 [comm] seq=84 sent=84 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:52:59.118 cam_hal: FB-OVF
+11:52:59.321 cam_hal: FB-OVF
+11:52:59.525 cam_hal: FB-OVF
+11:52:59.729 cam_hal: FB-OVF
+11:53:03.228 cam_hal: FB-OVF
+11:53:03.228 cam_hal: FB-OVF
+11:53:03.228 cam_hal: FB-OVF
+11:53:03.228 cam_hal: FB-OVF
+11:53:03.228 [comm] seq=94 sent=94 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:53:03.228 cam_hal: FB-OVF
+11:53:03.228 cam_hal: FB-OVF
+11:53:12.488 cam_hal: FB-OVF
+11:53:12.489 cam_hal: FB-OVF
+11:53:13.602 [comm] seq=104 sent=104 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:53:22.931 [comm] seq=114 sent=114 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:53:28.839 cam_hal: FB-OVF
+11:53:28.839 cam_hal: FB-OVF
+11:53:33.082 [comm] seq=124 sent=124 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:53:43.226 [comm] seq=134 sent=134 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:53:47.364 cam_hal: FB-OVF
+11:53:47.364 cam_hal: FB-OVF
+11:53:47.364 cam_hal: FB-OVF
+11:53:47.364 cam_hal: FB-OVF
+11:53:47.364 cam_hal: FB-OVF
+11:53:47.364 cam_hal: FB-OVF
+11:53:47.364 cam_hal: FB-OVF
+11:53:47.769 cam_hal: FB-OVF
+11:53:47.769 cam_hal: FB-OVF
+11:53:47.973 cam_hal: FB-OVF
+11:53:49.497 cam_hal: FB-OVF
+11:53:49.497 cam_hal: FB-OVF
+11:53:53.643 [comm] seq=144 sent=144 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:53:56.428 cam_hal: FB-OVF
+11:53:56.833 cam_hal: FB-OVF
+11:54:03.192 [comm] seq=154 sent=154 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:54:13.189 [comm] seq=165 sent=165 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:54:21.284 cam_hal: FB-OVF
+11:54:21.284 cam_hal: FB-OVF
+11:54:23.473 [comm] seq=175 sent=175 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:54:34.134 [comm] seq=185 sent=185 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:54:40.417 cam_hal: FB-OVF
+11:54:40.417 cam_hal: FB-OVF
+11:54:43.148 [comm] seq=195 sent=195 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:54:53.154 [comm] seq=205 sent=205 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:55:03.440 [comm] seq=215 sent=215 lost=0 retries=1 out_edges=0 wifi=up ch=6
+11:55:14.114 [comm] seq=225 sent=225 lost=0 retries=1 out_edges=0 wifi=up ch=6

@@ -1,7 +1,7 @@
 """Compute the report's metrics from a system-run folder written by tools/record_run.py.
 
-    python tools/run_metrics.py logs/system-runs/2026-12-06_8h             all nodes seen in the logs
-    python tools/run_metrics.py logs/system-runs/2026-12-06_8h --nodes 1   only D01 (D02 was off)
+    python tools/run_metrics.py logs/system-runs/2026-12-07_block-a             all nodes seen in the logs
+    python tools/run_metrics.py logs/system-runs/2026-12-07_block-a --nodes 1   only D01 (D02 was off)
 
 Reads only the run folder (gateway.log and supabase.log), so the numbers can be checked again later without the
 network. Prints the results as Markdown and writes them to <run>/results.md (overwritten on every run).
@@ -61,7 +61,7 @@ def spread(xs, fmt="{:.0f}"):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("run", type=Path, help="the run folder, e.g. logs/system-runs/2026-12-06_8h")
+    ap.add_argument("run", type=Path, help="the run folder, e.g. logs/system-runs/2026-12-07_block-a")
     ap.add_argument("--nodes", type=int, nargs="*", help="node ids to report (default: every node in link_stats)")
     a = ap.parse_args()
 

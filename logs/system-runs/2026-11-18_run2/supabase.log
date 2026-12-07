@@ -1,0 +1,3 @@
+08:36:21 D01 IN_USE -> FREE empty absent_s= 14 ai= empty demo= True
+08:37:54 D01 FREE -> IN_USE seated absent_s= 0 ai= empty demo= True
+watch done

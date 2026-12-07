@@ -7,7 +7,7 @@ itself needs live elsewhere (training recordings in [`ml/data/`](../ml/data/), l
 
 | What | Where | In git? | Made by |
 |---|---|---|---|
-| **System runs**: whole system running (walk-out tests, failure tests, the 8 h run) | `logs/system-runs/<date>_<name>/` | yes | `python tools/record_run.py <name> --minutes N [--demo]` |
+| **System runs**: whole system running (walk-out tests, failure tests, the 7 Dec runs) | `logs/system-runs/<date>_<name>/` | yes | `python tools/record_run.py <name> --minutes N [--demo]` |
 | **Device tests**: one part on its own (`firmware/device-tests/01`–`09`) | `logs/device-tests/<date>_<NN>_<device>[_<what>].txt` | yes | copy the Serial Monitor output, from the `=====` header down |
 | **Raw samples of long runs** (over 30 min, about 70 MB a day) | `logs/raw/<date>_<name>/samples.csv` | **no** (`.gitignore`) | `record_run.py … --samples` |
 | **Live data**: every desk event, room reading, photo check and link count | Supabase tables | — | the gateway, all the time |
@@ -50,7 +50,7 @@ logs/system-runs/2026-11-25_day1/
 | [2026-11-18_run1](system-runs/2026-11-18_run1/) | bench, old wiring | walk-out, radar cold start | **FAIL**: radar stuck in basic mode after a cold start; fixed in `fix(node): keep the radar in engineering mode` |
 | [2026-11-18_run2](system-runs/2026-11-18_run2/) | bench, old wiring | the same walk-out, after the fix | **PASS**: away → photo → Claude `empty` (4.5 s) → FREE; back → IN_USE; 241 batches, 0 lost |
 
-Data collection on the real setup: the 8 h run, **2026-12-06 23:17 to about 07:17 on 7 Dec (UTC+7)**, [`system-runs/2026-12-06_8h/`](system-runs/2026-12-06_8h/run.md), firmware as commit `b5bf41f`. (A 24 h run started at 21:14 was stopped at 22:57 and deleted: team decision to run 8 h.)
+Data collection on the real setup: the whole-system runs of **7 Dec** (`system-runs/2026-12-07_*`), with the room lights on. An 8 h overnight run on 6–7 Dec was deleted (team decision, 7 Dec): the room lights were off, so it did not represent a library.
 
 ### Device tests
 

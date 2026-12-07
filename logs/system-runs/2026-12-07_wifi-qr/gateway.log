@@ -1,0 +1,43 @@
+# wifi-qr started 2026-12-07T13:32:00, 30.0 min, demo=on
+13:32:01.637 demo=on pending_rows=0 wifi=up ch=6 ip=172.20.10.14 heap_internal=151148 psram=8372436
+13:32:01.637 D01 IN_USE person=1 score=0.99 (node AI) present=74s absent=0s face=0 ai=empty tof_empty=1396mm rx=1012 lost=4 dup=4 reboots=0
+13:32:13.356 [room] {"co2_ppm":2243,"temp_c":23.3,"rh":88.7,"lux":71,"sound_level":137,"sound_peak":924}
+13:33:13.586 [room] {"co2_ppm":2281,"temp_c":23.3,"rh":88.8,"lux":71,"sound_level":149,"sound_peak":816}
+13:34:06.555 [desk] D01 photo requested
+13:34:06.759 [photo] D01 14199 bytes
+13:34:09.990 [vision] 14199-byte photo, HTTP 200 in 3211 ms
+13:34:10.000 [vision] D01 -> items_only
+13:34:10.000 [desk] D01 IN_USE -> AWAY (items_only)
+13:34:12.905 [room] {"co2_ppm":2152,"temp_c":23.3,"rh":88.8,"lux":72,"sound_level":165,"sound_peak":2503}
+13:34:16.938 [desk] D01 AWAY -> AWAY (warning_sent)
+13:34:18.729 [discord] webhook HTTP 200
+13:34:21.053 [desk] D01 photo requested
+13:34:21.053 [photo] D01 14223 bytes
+13:34:23.840 [vision] 14223-byte photo, HTTP 200 in 2797 ms
+13:34:23.840 [vision] D01 -> empty
+13:34:25.194 [desk] D01 AWAY -> FREE (empty)
+13:34:32.348 [desk] D01 FREE -> IN_USE (seated)
+13:35:13.913 [room] {"co2_ppm":2141,"temp_c":23.3,"rh":88.8,"lux":71,"sound_level":198,"sound_peak":1498}
+13:36:13.996 [room] {"co2_ppm":2232,"temp_c":23.4,"rh":88.9,"lux":71,"sound_level":116,"sound_peak":638}
+13:37:13.014 [room] {"co2_ppm":2234,"temp_c":23.4,"rh":89.0,"lux":72,"sound_level":242,"sound_peak":1425}
+13:38:14.196 [room] {"co2_ppm":2186,"temp_c":23.4,"rh":89.1,"lux":72,"sound_level":169,"sound_peak":834}
+13:39:13.650 [room] {"co2_ppm":2199,"temp_c":23.4,"rh":89.1,"lux":73,"sound_level":117,"sound_peak":438}
+13:40:13.343 [room] {"co2_ppm":1907,"temp_c":23.5,"rh":89.1,"lux":73,"sound_level":163,"sound_peak":760}
+13:41:13.434 [room] {"co2_ppm":1954,"temp_c":23.5,"rh":89.2,"lux":73,"sound_level":121,"sound_peak":668}
+13:42:14.171 [room] {"co2_ppm":2054,"temp_c":23.5,"rh":89.2,"lux":73,"sound_level":173,"sound_peak":1360}
+13:43:13.723 [room] {"co2_ppm":2044,"temp_c":23.5,"rh":89.2,"lux":73,"sound_level":139,"sound_peak":653}
+13:44:14.616 [room] {"co2_ppm":2021,"temp_c":23.6,"rh":89.2,"lux":73,"sound_level":239,"sound_peak":795}
+13:45:14.103 [room] {"co2_ppm":1969,"temp_c":23.6,"rh":89.2,"lux":73,"sound_level":173,"sound_peak":751}
+13:46:14.093 [room] {"co2_ppm":1877,"temp_c":23.6,"rh":89.3,"lux":74,"sound_level":179,"sound_peak":1087}
+13:47:15.469 [room] {"co2_ppm":1904,"temp_c":23.6,"rh":89.2,"lux":73,"sound_level":189,"sound_peak":2500}
+13:48:14.421 [room] {"co2_ppm":1845,"temp_c":23.7,"rh":89.2,"lux":72,"sound_level":117,"sound_peak":624}
+13:48:22.938 [room] SCD41 single shot gave no reading
+13:49:14.261 [room] {"co2_ppm":1845,"temp_c":23.7,"rh":89.2,"lux":73,"sound_level":153,"sound_peak":651}
+13:50:14.926 [room] {"co2_ppm":1150,"temp_c":23.6,"rh":89.6,"lux":73,"sound_level":181,"sound_peak":698}
+13:51:14.560 [room] {"co2_ppm":1602,"temp_c":23.6,"rh":89.5,"lux":73,"sound_level":117,"sound_peak":604}
+13:52:15.426 [room] {"co2_ppm":1701,"temp_c":23.7,"rh":89.6,"lux":73,"sound_level":153,"sound_peak":674}
+13:53:14.910 [room] {"co2_ppm":1807,"temp_c":23.7,"rh":89.5,"lux":73,"sound_level":113,"sound_peak":1150}
+13:54:15.587 [room] {"co2_ppm":1838,"temp_c":23.7,"rh":89.5,"lux":72,"sound_level":137,"sound_peak":687}
+13:55:15.159 [room] {"co2_ppm":1896,"temp_c":23.8,"rh":89.4,"lux":73,"sound_level":150,"sound_peak":628}
+13:55:23.506 [room] SCD41 single shot gave no reading
+13:56:15.001 [room] {"co2_ppm":1896,"temp_c":23.8,"rh":89.4,"lux":73,"sound_level":120,"sound_peak":672}

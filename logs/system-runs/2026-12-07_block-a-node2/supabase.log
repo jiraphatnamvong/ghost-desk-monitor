@@ -1,0 +1,53 @@
+# block-a-node2 started 2026-12-07T11:56:13, 30.0 min, demo=on
+11:56:14.100 settings demo_mode -> true
+12:02:29.119 desk_events {"id": 554, "created_at": "2026-12-07T05:02:31.301461+00:00", "node_id": 0, "state": "BOOT", "prev_state": "BOOT", "reason": "gateway_boot", "absent_s": null, "ai_class": null, "presence": null, "demo": false}
+12:02:29.119 desk_events {"id": 555, "created_at": "2026-12-07T05:02:31.487266+00:00", "node_id": 1, "state": "FREE", "prev_state": "FREE", "reason": "node_joined", "absent_s": 0, "ai_class": "none", "presence": 0, "demo": false}
+12:02:36.000 desk_events {"id": 556, "created_at": "2026-12-07T05:02:36.715+00:00", "node_id": 1, "state": "IN_USE", "prev_state": "FREE", "reason": "seated", "absent_s": 0, "ai_class": "none", "presence": 0.99, "demo": true}
+12:03:29.129 room_env {"id": 1441, "created_at": "2026-12-07T05:03:30.057+00:00", "co2_ppm": 2168, "temp_c": 20.6, "rh": 75, "lux": 75, "sound_level": 208, "sound_peak": 1735}
+12:04:29.482 room_env {"id": 1442, "created_at": "2026-12-07T05:04:30.206+00:00", "co2_ppm": 2827, "temp_c": 20.6, "rh": 72.7, "lux": 73, "sound_level": 137, "sound_peak": 628}
+12:05:21.487 photo_checks {"id": 337, "created_at": "2026-12-07T05:05:23.458+00:00", "node_id": 1, "answer": "person", "http_code": 200, "ms": 3780, "photo_bytes": 55590, "manual": false, "demo": true}
+12:05:23.694 desk_events {"id": 557, "created_at": "2026-12-07T05:05:23.491+00:00", "node_id": 1, "state": "IN_USE", "prev_state": "IN_USE", "reason": "camera_sees_person", "absent_s": 0, "ai_class": "person", "presence": 0.11, "demo": true}
+12:05:29.367 room_env {"id": 1443, "created_at": "2026-12-07T05:05:30.253+00:00", "co2_ppm": 3208, "temp_c": 20.5, "rh": 70.9, "lux": 71, "sound_level": 186, "sound_peak": 730}
+12:05:36.066 photo_checks {"id": 338, "created_at": "2026-12-07T05:05:38.354+00:00", "node_id": 1, "answer": "person", "http_code": 200, "ms": 2864, "photo_bytes": 55499, "manual": false, "demo": true}
+12:05:37.754 desk_events {"id": 558, "created_at": "2026-12-07T05:05:38.392+00:00", "node_id": 1, "state": "IN_USE", "prev_state": "IN_USE", "reason": "camera_sees_person", "absent_s": 0, "ai_class": "person", "presence": 0.05, "demo": true}
+12:05:49.720 photo_checks {"id": 339, "created_at": "2026-12-07T05:05:52.093+00:00", "node_id": 1, "answer": "person", "http_code": 200, "ms": 2895, "photo_bytes": 16214, "manual": false, "demo": true}
+12:05:51.942 desk_events {"id": 559, "created_at": "2026-12-07T05:05:52.139+00:00", "node_id": 1, "state": "IN_USE", "prev_state": "IN_USE", "reason": "camera_sees_person", "absent_s": 0, "ai_class": "person", "presence": 0.03, "demo": true}
+12:06:28.325 room_env {"id": 1444, "created_at": "2026-12-07T05:06:30.413+00:00", "co2_ppm": 3243, "temp_c": 20.7, "rh": 72, "lux": 75, "sound_level": 184, "sound_peak": 758}
+12:07:30.152 room_env {"id": 1445, "created_at": "2026-12-07T05:07:30.528+00:00", "co2_ppm": 3312, "temp_c": 20.8, "rh": 74.7, "lux": 75, "sound_level": 216, "sound_peak": 1609}
+12:08:30.076 room_env {"id": 1446, "created_at": "2026-12-07T05:08:30.532+00:00", "co2_ppm": 3228, "temp_c": 21, "rh": 76.9, "lux": 77, "sound_level": 148, "sound_peak": 872}
+12:09:29.199 room_env {"id": 1447, "created_at": "2026-12-07T05:09:30.633+00:00", "co2_ppm": 3455, "temp_c": 21.1, "rh": 78.3, "lux": 71, "sound_level": 133, "sound_peak": 871}
+12:10:28.430 room_env {"id": 1448, "created_at": "2026-12-07T05:10:30.633+00:00", "co2_ppm": 3200, "temp_c": 21.2, "rh": 79.8, "lux": 74, "sound_level": 171, "sound_peak": 879}
+12:11:30.309 room_env {"id": 1449, "created_at": "2026-12-07T05:11:30.736+00:00", "co2_ppm": 3358, "temp_c": 21.3, "rh": 80.5, "lux": 73, "sound_level": 149, "sound_peak": 904}
+12:12:27.492 link_stats {"id": 222, "created_at": "2026-12-07T05:12:29.512+00:00", "node_id": 1, "rx": 607, "lost": 0, "dup": 1, "reboots": 0, "offline": false}
+12:12:29.640 room_env {"id": 1450, "created_at": "2026-12-07T05:12:30.742+00:00", "co2_ppm": 3435, "temp_c": 21.1, "rh": 78.8, "lux": 73, "sound_level": 161, "sound_peak": 846}
+12:13:28.709 room_env {"id": 1451, "created_at": "2026-12-07T05:13:30.843+00:00", "co2_ppm": 3475, "temp_c": 21, "rh": 76.5, "lux": 73, "sound_level": 166, "sound_peak": 888}
+12:14:28.704 room_env {"id": 1452, "created_at": "2026-12-07T05:14:30.846+00:00", "co2_ppm": 3477, "temp_c": 20.8, "rh": 73.9, "lux": 72, "sound_level": 161, "sound_peak": 1077}
+12:14:56.828 desk_events {"id": 560, "created_at": "2026-12-07T05:14:57.399+00:00", "node_id": 1, "state": "IN_USE", "prev_state": "IN_USE", "reason": "camera_sees_person", "absent_s": 0, "ai_class": "person", "presence": 0.24, "demo": true}
+12:14:57.067 photo_checks {"id": 340, "created_at": "2026-12-07T05:14:57.371+00:00", "node_id": 1, "answer": "person", "http_code": 200, "ms": 3022, "photo_bytes": 17647, "manual": false, "demo": true}
+12:15:30.536 room_env {"id": 1453, "created_at": "2026-12-07T05:15:30.956+00:00", "co2_ppm": 3532, "temp_c": 20.7, "rh": 71.6, "lux": 72, "sound_level": 181, "sound_peak": 1245}
+12:15:56.364 photo_checks {"id": 341, "created_at": "2026-12-07T05:15:57.54+00:00", "node_id": 1, "answer": "person", "http_code": 200, "ms": 2816, "photo_bytes": 17718, "manual": false, "demo": true}
+12:16:30.394 room_env {"id": 1454, "created_at": "2026-12-07T05:16:31.009+00:00", "co2_ppm": 3496, "temp_c": 20.6, "rh": 69.7, "lux": 73, "sound_level": 166, "sound_peak": 828}
+12:17:30.554 room_env {"id": 1455, "created_at": "2026-12-07T05:17:31.017+00:00", "co2_ppm": 3682, "temp_c": 20.6, "rh": 69, "lux": 73, "sound_level": 110, "sound_peak": 744}
+12:18:30.342 room_env {"id": 1456, "created_at": "2026-12-07T05:18:31.12+00:00", "co2_ppm": 3603, "temp_c": 20.8, "rh": 71.1, "lux": 70, "sound_level": 144, "sound_peak": 1023}
+12:18:56.508 desk_events {"id": 561, "created_at": "2026-12-07T05:18:58.542+00:00", "node_id": 1, "state": "FREE", "prev_state": "IN_USE", "reason": "empty", "absent_s": 14, "ai_class": "empty", "presence": 0.08, "demo": true}
+12:18:56.724 photo_checks {"id": 342, "created_at": "2026-12-07T05:18:58.501+00:00", "node_id": 1, "answer": "empty", "http_code": 200, "ms": 3754, "photo_bytes": 13569, "manual": false, "demo": true}
+12:19:10.350 desk_events {"id": 562, "created_at": "2026-12-07T05:19:10.992+00:00", "node_id": 1, "state": "IN_USE", "prev_state": "FREE", "reason": "seated", "absent_s": 0, "ai_class": "empty", "presence": 0.96, "demo": true}
+12:19:30.424 room_env {"id": 1457, "created_at": "2026-12-07T05:19:31.369+00:00", "co2_ppm": 3521, "temp_c": 20.9, "rh": 73.8, "lux": 68, "sound_level": 216, "sound_peak": 910}
+12:19:56.031 desk_events {"id": 563, "created_at": "2026-12-07T05:19:56.899+00:00", "node_id": 1, "state": "FREE", "prev_state": "IN_USE", "reason": "empty", "absent_s": 14, "ai_class": "empty", "presence": 0.02, "demo": true}
+12:19:56.286 photo_checks {"id": 343, "created_at": "2026-12-07T05:19:56.891+00:00", "node_id": 1, "answer": "empty", "http_code": 200, "ms": 3596, "photo_bytes": 13228, "manual": false, "demo": true}
+12:20:16.715 desk_events {"id": 564, "created_at": "2026-12-07T05:20:18.848+00:00", "node_id": 1, "state": "IN_USE", "prev_state": "FREE", "reason": "seated", "absent_s": 0, "ai_class": "empty", "presence": 0.96, "demo": true}
+12:20:29.372 room_env {"id": 1458, "created_at": "2026-12-07T05:20:31.528+00:00", "co2_ppm": 3664, "temp_c": 21, "rh": 75.5, "lux": 71, "sound_level": 179, "sound_peak": 1398}
+12:21:23.278 desk_events {"id": 565, "created_at": "2026-12-07T05:21:23.652+00:00", "node_id": 1, "state": "FREE", "prev_state": "IN_USE", "reason": "empty", "absent_s": 13, "ai_class": "empty", "presence": 0, "demo": true}
+12:21:23.554 photo_checks {"id": 344, "created_at": "2026-12-07T05:21:23.639+00:00", "node_id": 1, "answer": "empty", "http_code": 200, "ms": 2938, "photo_bytes": 13804, "manual": false, "demo": true}
+12:21:29.795 room_env {"id": 1459, "created_at": "2026-12-07T05:21:31.645+00:00", "co2_ppm": 3355, "temp_c": 21.1, "rh": 77, "lux": 68, "sound_level": 211, "sound_peak": 710}
+12:21:34.233 desk_events {"id": 566, "created_at": "2026-12-07T05:21:36.547+00:00", "node_id": 1, "state": "IN_USE", "prev_state": "FREE", "reason": "seated", "absent_s": 0, "ai_class": "empty", "presence": 0.95, "demo": true}
+12:22:27.638 link_stats {"id": 223, "created_at": "2026-12-07T05:22:29.528+00:00", "node_id": 1, "rx": 607, "lost": 0, "dup": 6, "reboots": 0, "offline": false}
+12:22:29.777 room_env {"id": 1460, "created_at": "2026-12-07T05:22:31.651+00:00", "co2_ppm": 3420, "temp_c": 21.2, "rh": 78.5, "lux": 72, "sound_level": 136, "sound_peak": 562}
+12:23:17.104 photo_checks {"id": 345, "created_at": "2026-12-07T05:23:19.014+00:00", "node_id": 1, "answer": "person", "http_code": 200, "ms": 3024, "photo_bytes": 13846, "manual": false, "demo": true}
+12:23:18.778 desk_events {"id": 567, "created_at": "2026-12-07T05:23:19.015+00:00", "node_id": 1, "state": "IN_USE", "prev_state": "IN_USE", "reason": "camera_sees_person", "absent_s": 0, "ai_class": "person", "presence": 0.05, "demo": true}
+12:23:31.326 room_env {"id": 1461, "created_at": "2026-12-07T05:23:31.765+00:00", "co2_ppm": 3615, "temp_c": 21.3, "rh": 80, "lux": 42, "sound_level": 193, "sound_peak": 677}
+12:23:39.944 poll error link_stats: [WinError 10054] An existing connection was forcibly closed by the remote host
+13:14:47.879 poll error desk_events: <urlopen error [Errno 11001] getaddrinfo failed>
+13:14:47.919 poll error photo_checks: <urlopen error [Errno 11001] getaddrinfo failed>
+13:14:47.923 poll error room_env: <urlopen error [Errno 11001] getaddrinfo failed>
+13:14:47.925 poll error link_stats: <urlopen error [Errno 11001] getaddrinfo failed>
