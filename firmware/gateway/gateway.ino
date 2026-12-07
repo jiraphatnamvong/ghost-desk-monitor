@@ -15,6 +15,7 @@
 //                                   cal <node> · snap <node> · face <node> <0|1|2>
 
 #include <WiFi.h>
+#include <esp_wifi.h>
 #include <ArduinoOTA.h>
 #include "protocol.h"
 #include "pins.h"
@@ -175,6 +176,45 @@ void setup() {
   Serial.println("[boot] ready. Type help in the Serial Monitor.");
 }
 
+// ---- Wi-Fi loss without losing the desks ----
+// ESP-NOW works only while the gateway and the nodes share one radio channel (the hotspot's). The core's
+// auto-reconnect scans every channel when the hotspot goes away, so in the 7 Dec Wi-Fi test the gateway stopped
+// hearing D01 within 12 s and the desk went OFFLINE. Instead, once joined: hold the last channel, and every
+// WIFI_RETRY_MS try to rejoin for at most WIFI_TRY_MS (well under the gateway's 10 s OFFLINE_AFTER_MS), then return.
+#define WIFI_RETRY_MS 15000
+#define WIFI_TRY_MS 3000
+static void wifiGuard() {
+  static uint8_t ch = 0;  // the channel ESP-NOW is on; 0 until the first join
+  static uint32_t lostAt = 0, tryAt = 0;
+  static bool lost = false, trying = false;
+  uint32_t now = millis();
+  if (WiFi.isConnected()) {
+    if (!ch) WiFi.setAutoReconnect(false);  // from now on this function rejoins, not the core
+    ch = WiFi.channel();
+    if (lost) Serial.printf("[wifi] back after %lu s, channel %u\n", (unsigned long)((now - lostAt) / 1000), ch);
+    lost = trying = false;
+    return;
+  }
+  if (!ch) return;  // not joined since boot: the core keeps trying, as before
+  if (!lost) {
+    lost = true;
+    lostAt = tryAt = now;
+    WiFi.disconnect();  // stop a reconnect the core may have started
+    Serial.printf("[wifi] lost: ESP-NOW stays on channel %u, rejoin tried every %d s\n", ch, WIFI_RETRY_MS / 1000);
+  }
+  if (trying && now - tryAt > WIFI_TRY_MS) {
+    trying = false;
+    WiFi.disconnect();  // give up this try; the radio goes back to the channel below
+  }
+  if (trying) return;
+  if (WiFi.channel() != ch) esp_wifi_set_channel(ch, WIFI_SECOND_CHAN_NONE);
+  if (now - tryAt > WIFI_RETRY_MS) {
+    tryAt = now;
+    trying = true;
+    WiFi.begin(WIFI_SSID, WIFI_PASS, ch);  // looks on the old channel first, then the others
+  }
+}
+
 void loop() {
   static String line;
   while (Serial.available()) {
@@ -186,6 +226,7 @@ void loop() {
       line += c;
     }
   }
+  wifiGuard();
   if (g_ota) ArduinoOTA.handle();
   delay(20);
 }

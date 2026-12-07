@@ -137,6 +137,10 @@ static void onSent(const esp_now_send_info_t *, esp_now_send_status_t status) {
 // keeps a desk IN_USE forever. After STALE_MS with no new reading, send "nothing": a zero radar frame, 0 mm ToF.
 // The model treats both as "no person" (checked 7 Dec: dead radar -> 0.3 %, ToF all missing -> 1.9 % on an empty desk).
 #define STALE_MS 1000
+// A VL53L1X that lost power forgets its set-up and never sends again (found 7 Dec: wire 6 out and back, 0 readings
+// until a reboot). After TOF_RETRY_MS with no reading, tofTask runs the set-up again, then every TOF_RETRY_MS.
+#define TOF_RETRY_MS 5000
+static bool initTof();
 
 static void radarTask(void *) {
   uint32_t lastModeCheck = millis();
@@ -186,7 +190,7 @@ static void outTask(void *) {
 
 static void tofTask(void *) {
   uint16_t lastMm = 0;
-  uint32_t lastNew = millis();
+  uint32_t lastNew = millis(), lastTry = millis();
   TickType_t wake = xTaskGetTickCount();
   for (;;) {
     vTaskDelayUntil(&wake, pdMS_TO_TICKS(100));
@@ -196,6 +200,12 @@ static void tofTask(void *) {
       lastNew = millis();
     } else if (millis() - lastNew > STALE_MS) {
       lastMm = 0;  // no new reading for 1 s: say "no reading", don't repeat the old one
+      if (millis() - lastNew > TOF_RETRY_MS && millis() - lastTry > TOF_RETRY_MS) {
+        lastTry = millis();
+        g_tofOk = initTof();  // takes up to the 500 ms I2C timeout; the samples of that moment are skipped
+        Serial.printf("[tof] no reading for %lu s: set-up again %s\n", (millis() - lastNew) / 1000,
+                      g_tofOk ? "ok" : "failed (will retry)");
+      }
     }
     Sample s;
     s.ms = millis();
@@ -586,6 +596,45 @@ static void command(String line) {
   }
 }
 
+// ---- Wi-Fi loss without losing the desks ----
+// ESP-NOW works only while the gateway and the nodes share one radio channel (the hotspot's). The core's
+// auto-reconnect scans every channel when the hotspot goes away, so in the 7 Dec Wi-Fi test the gateway stopped
+// hearing D01 within 12 s and the desk went OFFLINE. Instead, once joined: hold the last channel, and every
+// WIFI_RETRY_MS try to rejoin for at most WIFI_TRY_MS (well under the gateway's 10 s OFFLINE_AFTER_MS), then return.
+#define WIFI_RETRY_MS 15000
+#define WIFI_TRY_MS 3000
+static void wifiGuard() {
+  static uint8_t ch = 0;  // the channel ESP-NOW is on; 0 until the first join
+  static uint32_t lostAt = 0, tryAt = 0;
+  static bool lost = false, trying = false;
+  uint32_t now = millis();
+  if (WiFi.isConnected()) {
+    if (!ch) WiFi.setAutoReconnect(false);  // from now on this function rejoins, not the core
+    ch = WiFi.channel();
+    if (lost) Serial.printf("[wifi] back after %lu s, channel %u\n", (unsigned long)((now - lostAt) / 1000), ch);
+    lost = trying = false;
+    return;
+  }
+  if (!ch) return;  // not joined since boot: the core keeps trying, as before
+  if (!lost) {
+    lost = true;
+    lostAt = tryAt = now;
+    WiFi.disconnect();  // stop a reconnect the core may have started
+    Serial.printf("[wifi] lost: ESP-NOW stays on channel %u, rejoin tried every %d s\n", ch, WIFI_RETRY_MS / 1000);
+  }
+  if (trying && now - tryAt > WIFI_TRY_MS) {
+    trying = false;
+    WiFi.disconnect();  // give up this try; the radio goes back to the channel below
+  }
+  if (trying) return;
+  if (WiFi.channel() != ch) esp_wifi_set_channel(ch, WIFI_SECOND_CHAN_NONE);
+  if (now - tryAt > WIFI_RETRY_MS) {
+    tryAt = now;
+    trying = true;
+    WiFi.begin(WIFI_SSID, WIFI_PASS, ch);  // looks on the old channel first, then the others
+  }
+}
+
 void loop() {
   static String line;
   while (Serial.available()) {
@@ -608,6 +657,7 @@ void loop() {
   } else {
     pressedAt = 0;
   }
+  wifiGuard();
   if (g_ota) ArduinoOTA.handle();
   delay(20);
 }
