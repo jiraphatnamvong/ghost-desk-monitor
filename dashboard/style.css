@@ -1,0 +1,754 @@
+/* Ghost-Desk live dashboard: the same notice-board look as the project site (DESIGN.md):
+   toner on photocopy paper, ruled lines instead of boxes, highlighter inks only for desk states. */
+
+:root {
+  color-scheme: light;
+  --paper: #f8f9fb;
+  --paper-shadow: #eceef2;
+  --toner: #1b1c1e;
+  --toner-press: #33353a;
+  --toner-2: #474a4f;
+  --toner-3: #6b6e73;
+  --rule-soft: #c5c9d0;
+  --hl-pink: #ff8cc6;
+  --hl-yellow: #ffe94a;
+  --hl-green: #96f07e;
+  --stamp: #5a3fc0;
+  --gutter: clamp(16px, 4vw, 40px);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--toner);
+  font-family: "Sarabun", "Leelawadee UI", Tahoma, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  font-feature-settings: "tnum" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #d3d7de;
+}
+
+:focus-visible {
+  outline: 2px solid var(--stamp);
+  outline-offset: 3px;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--toner-3);
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+code {
+  font-family: Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--paper-shadow);
+  padding: 1px 4px;
+}
+
+.skip {
+  position: absolute;
+  top: -60px;
+  left: 8px;
+  padding: 8px 12px;
+  background: var(--toner);
+  color: var(--paper);
+}
+
+.skip:focus {
+  top: 8px;
+}
+
+/* ---------- masthead ---------- */
+
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 24px;
+  min-height: 60px;
+  padding: 8px var(--gutter);
+  background: var(--paper);
+  border-bottom: 1px solid var(--toner);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.brand svg {
+  width: 28px;
+  height: 28px;
+}
+
+.brand b {
+  font-weight: 800;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex: 1 1 auto;
+}
+
+nav a {
+  padding: 6px 2px;
+  font-weight: 600;
+  color: var(--toner-2);
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+
+nav a:hover,
+nav a[aria-current] {
+  color: var(--toner);
+  border-bottom-color: var(--toner);
+}
+
+.link-state {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--toner-2);
+}
+
+.link-state::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border: 1.5px solid var(--toner-3);
+  border-radius: 50%;
+  vertical-align: 1px;
+}
+
+.link-state[data-live]::before {
+  background: var(--hl-green);
+  border-color: var(--toner);
+}
+
+/* ---------- sheets ---------- */
+
+main {
+  padding-bottom: 64px;
+  outline: none;
+}
+
+.sheet {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.head {
+  padding-top: clamp(28px, 5vw, 56px);
+  padding-bottom: 22px;
+}
+
+.head h1,
+.setup h1 {
+  font-size: clamp(40px, 7vw, 84px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.lede {
+  max-width: 62ch;
+  margin-top: 12px;
+  font-size: clamp(17px, 1.5vw, 20px);
+}
+
+.note {
+  max-width: 68ch;
+  font-size: 15px;
+  color: var(--toner-2);
+}
+
+.warn {
+  max-width: 68ch;
+  margin: 12px 0;
+  padding: 10px 14px;
+  border: 1.5px dashed var(--toner);
+  font-weight: 600;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin: 40px 0 14px;
+  padding-top: 18px;
+  border-top: 2px solid var(--toner);
+}
+
+.section-head h2 {
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.ref {
+  font-size: 13px;
+  color: var(--toner-2);
+}
+
+/* the one-line answer under a heading: "1 desk is free: D02.", "Check desk D01." */
+.answer {
+  max-width: 62ch;
+  margin-top: 10px;
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.section-head + .answer {
+  margin: 0 0 16px;
+}
+
+.loading {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--toner-2);
+}
+
+.muted {
+  color: var(--toner-2);
+  font-weight: 400;
+}
+
+/* ---------- highlighter and stamp ---------- */
+
+.hl {
+  position: relative;
+  isolation: isolate;
+  padding: 0 0.12em;
+}
+
+.hl::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0.08em -0.08em 0.02em;
+  background: var(--hl-yellow);
+  border-radius: 0.18em 0.32em 0.22em 0.4em;
+  transform: skewX(-6deg) rotate(-1deg);
+  mix-blend-mode: multiply;
+}
+
+.hl[data-ink="pink"]::before {
+  background: var(--hl-pink);
+}
+
+.hl[data-ink="green"]::before {
+  background: var(--hl-green);
+}
+
+.hl[data-ink="none"]::before {
+  inset: 0 -0.1em;
+  background: none;
+  border: 1.5px dashed var(--toner-2);
+  border-radius: 0;
+  transform: none;
+}
+
+.tally {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: 16px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.stamp {
+  display: inline-block;
+  padding: 3px 10px 4px;
+  border: 2px solid var(--stamp);
+  outline: 1px solid var(--stamp);
+  outline-offset: 2px;
+  color: var(--stamp);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  transform: rotate(-4deg);
+  mix-blend-mode: multiply;
+}
+
+/* ---------- desks ---------- */
+
+.desks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 18px;
+}
+
+.desk {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  min-height: 150px;
+  padding: 14px 16px 16px;
+  border: 1.5px solid var(--toner);
+  background: var(--paper);
+  text-decoration: none;
+  transition: background-color 0.18s var(--ease);
+}
+
+.desk:hover {
+  background: var(--paper-shadow);
+}
+
+.desk[data-state="none"],
+.desk[data-state="OFFLINE"] {
+  border-style: dashed;
+}
+
+.desk-name {
+  font-size: clamp(32px, 4vw, 44px);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+.desk-state {
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.desk-detail {
+  font-size: 14px;
+  color: var(--toner-2);
+  line-height: 1.45;
+}
+
+/* belongings mark: a small bag drawn in toner, top right */
+.desk-bag {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 20px;
+  height: 16px;
+  border: 2px solid var(--toner);
+  border-radius: 2px 2px 4px 4px;
+}
+
+.desk-bag::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  top: -7px;
+  height: 6px;
+  border: 2px solid var(--toner);
+  border-bottom: 0;
+  border-radius: 6px 6px 0 0;
+}
+
+/* an away desk's clock: ruled track, yellow highlighter up to now, a toner tick at the warning */
+.away-bar {
+  display: grid;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.track {
+  position: relative;
+  display: block;
+  height: 12px;
+  border: 1.5px solid var(--toner);
+  background: var(--paper);
+}
+
+.fill {
+  position: absolute;
+  inset: 0;
+  background: var(--hl-yellow);
+  mix-blend-mode: multiply;
+  transform-origin: left center;
+  transition: transform 0.6s var(--ease);
+}
+
+.tick {
+  position: absolute;
+  top: -5px;
+  bottom: -5px;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--toner);
+}
+
+.track-labels {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--toner-2);
+}
+
+.track-labels b {
+  color: var(--toner);
+  font-weight: 700;
+}
+
+/* a desk cell is narrow: one label per line */
+.desk .track-labels {
+  flex-direction: column;
+  gap: 0;
+}
+
+.desk-page .away-bar {
+  max-width: 460px;
+}
+
+.desk-page .track-labels {
+  font-size: 15px;
+}
+
+.free-now {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.free-now a {
+  text-decoration: none;
+}
+
+/* ---------- the desk rule, as ruled steps ---------- */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 2px solid var(--toner);
+}
+
+.steps li {
+  display: grid;
+  align-content: start;
+  gap: 2px;
+  padding: 10px 14px 14px 0;
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.step-time {
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.step-when {
+  font-size: 13px;
+  color: var(--toner-2);
+}
+
+.step-result {
+  font-weight: 700;
+}
+
+/* ---------- staff tables ---------- */
+
+.register {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 2px solid var(--toner);
+}
+
+.register th,
+.register td {
+  padding: 11px 16px 11px 0;
+  border-bottom: 1px solid var(--rule-soft);
+  text-align: left;
+  vertical-align: baseline;
+}
+
+.register thead th {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--toner-2);
+}
+
+.register tbody th {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.register td:last-child,
+.register thead th:last-child {
+  padding-right: 0;
+}
+
+/* ---------- room readings ---------- */
+
+.register-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  margin: 0;
+  border-top: 2px solid var(--toner);
+}
+
+.register-grid > div {
+  padding: 10px 14px 14px 0;
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.register-grid dt {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--toner-2);
+}
+
+.register-grid dd {
+  margin: 2px 0 0;
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.register-grid dd.sub,
+.register-grid dd.flag {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--toner-2);
+}
+
+.register-grid dd.flag {
+  color: var(--toner);
+}
+
+/* ---------- desk page (opened from the QR code) ---------- */
+
+.desk-page {
+  display: grid;
+  gap: 14px;
+  padding-top: clamp(32px, 8vw, 72px);
+  max-width: 640px;
+}
+
+.desk-big {
+  font-size: clamp(64px, 20vw, 140px);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+}
+
+.desk-word {
+  font-size: clamp(32px, 9vw, 52px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+/* ---------- buttons and lists ---------- */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin-top: 6px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 10px 20px;
+  border: 2px solid var(--toner);
+  background: var(--toner);
+  color: var(--paper);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.18s var(--ease);
+}
+
+.button:hover {
+  background: var(--toner-press);
+}
+
+.button.quiet,
+.button[aria-pressed="false"] {
+  background: var(--paper);
+  color: var(--toner);
+}
+
+.button.quiet:hover,
+.button[aria-pressed="false"]:hover {
+  background: var(--paper-shadow);
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 2px solid var(--toner);
+}
+
+.list li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.setup {
+  padding-top: 48px;
+  display: grid;
+  gap: 16px;
+}
+
+.setup ol {
+  max-width: 62ch;
+  padding-left: 22px;
+}
+
+/* ---------- printable desk cards ---------- */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+  width: min(100%, 1100px);
+  margin: 24px auto 0;
+  padding: 0 var(--gutter);
+}
+
+.card {
+  display: grid;
+  gap: 12px;
+  padding: 20px;
+  border: 1.5px dashed var(--toner);
+  break-inside: avoid;
+  background: #fff;
+}
+
+.card-name {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+}
+
+.card-codes {
+  display: flex;
+  gap: 16px;
+}
+
+.card figure {
+  margin: 0;
+  text-align: center;
+}
+
+.qr svg {
+  display: block;
+  width: 132px;
+  height: 132px;
+}
+
+.card figcaption {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.card-rule {
+  font-size: 13px;
+  color: var(--toner-2);
+}
+
+@media print {
+  .bar,
+  .no-print,
+  .skip {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  nav {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .desks {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .desk {
+    min-height: 130px;
+    padding: 12px;
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .register th,
+  .register td {
+    padding-right: 10px;
+    font-size: 15px;
+  }
+
+  .register tbody th {
+    font-size: 18px;
+  }
+
+  .register .ago {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
